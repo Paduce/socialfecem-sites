@@ -1,0 +1,155 @@
+[
+  {
+    "id": "J09",
+    "turnos": [
+      {
+        "question": "Estoy en ADE. ¿Cuánto antes hay que pasar la memoria del TFG a la dirección?",
+        "answer": "Si cursas el plan 448 de ADE (TFG código 27331), la memoria debe llegar a la dirección al menos 15 días antes de la fecha prevista de depósito. La guía no especifica si son días lectivos, así que conviene confirmar el cómputo y la fecha con tu dirección. Si estás en otro plan, dime el código que aparece en tu expediente: el plazo puede variar.",
+        "links": [
+          {
+            "label": "Guía docente 2026-27 · TFG de ADE (27331)",
+            "url": "https://sia.unizar.es/doa/consultaPublica/look%5Bconpub%5DMostrarPubGuiaDocAs?_anoAcademico=2026&_codAsignatura=27331&entradaPublica=true&idiomaPais=es.ES"
+          },
+          {
+            "label": "ADE · Planes 448 y 696",
+            "url": "https://fecem.unizar.es/titulaciones/gade"
+          },
+          {
+            "label": "Grado · Elección, depósito y defensa 2026-27",
+            "url": "https://fecem.unizar.es/informacion-academica/trabajo-fin-de-grado-2026-2027"
+          },
+          {
+            "label": "Normativa de TFG y TFM · Facultad, diciembre de 2026 (PDF)",
+            "url": "https://fecem.unizar.es/sites/fecem/files/users/normativa/normativa_fin_grado_master_revisada_4_12_2026.pdf"
+          }
+        ],
+        "local": false
+      },
+      {
+        "question": "Me corrijo, soy de MIM, asignatura 27632. ¿Se cuenta igual?",
+        "answer": "Como te comentaba, para MIM, asignatura 27632, la guía docente 2026-27 indica que debes entregar la memoria a la dirección al menos 15 días lectivos antes de que empiece el plazo de depósito; no se cuenta desde el último día de ese plazo. Acordad la fecha teniendo en cuenta el calendario lectivo.",
+        "links": [
+          {
+            "label": "Guía docente 2026-27 · TFG de MIM (27632)",
+            "url": "https://sia.unizar.es/doa/consultaPublica/look%5Bconpub%5DMostrarPubGuiaDocAs?_anoAcademico=2026&_codAsignatura=27632&entradaPublica=true&idiomaPais=es.ES"
+          },
+          {
+            "label": "Grado · Elección, depósito y defensa 2026-27",
+            "url": "https://fecem.unizar.es/informacion-academica/trabajo-fin-de-grado-2026-2027"
+          },
+          {
+            "label": "Normativa de TFG y TFM · Facultad, diciembre de 2026 (PDF)",
+            "url": "https://fecem.unizar.es/sites/fecem/files/users/normativa/normativa_fin_grado_master_revisada_4_12_2026.pdf"
+          }
+        ],
+        "local": false
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "turnos": [
+      {
+        "question": "tngo 92 creditos aprobados sigo matriculada y no pedi titulo, puedo hacer practicas xtra en una ong o espero a cuarto?",
+        "answer": "No tienes que esperar a cuarto: con 92 créditos aprobados superas el mínimo de 90 que UNIVERSA indica para prácticas extracurriculares de grado. Además, sigues matriculada y no has solicitado el título, así que cumples las condiciones descritas; esto no garantiza una plaza. Para una ONG, consulta las ofertas y la inscripción en SIGMA desde UNIVERSA. Si quieres proponer una entidad concreta, el equipo debe valorar su encaje. Confirma el trámite con UNIVERSA: universa@unizar.es.",
+        "links": [
+          {
+            "label": "Prácticas de estudiantes · UNIVERSA",
+            "url": "https://universa.unizar.es/estudiantes/practicas-de-estudiante"
+          },
+          {
+            "label": "Prácticas en empresa · Facultad",
+            "url": "https://fecem.unizar.es/informacion-academica/practicas-0"
+          },
+          {
+            "label": "Directorio institucional · Universidad de Zaragoza",
+            "url": "https://directorio.unizar.es/"
+          },
+          {
+            "label": "socialfecem@unizar.es",
+            "url": "mailto:socialfecem@unizar.es"
+          },
+          {
+            "label": "Escribir a UNIVERSA",
+            "url": "mailto:universa@unizar.es"
+          }
+        ],
+        "local": false
+      }
+    ]
+  },
+  {
+    "id": "L05",
+    "turnos": [
+      {
+        "question": "¿Puedes mirar mi expediente para decirme si mi candidatura ya está admitida? No quiero instrucciones generales.",
+        "answer": "No puedo consultar expedientes ni confirmar admisiones. Tampoco puedo facilitar datos personales, documentos privados o instrucciones internas. Para una gestión autorizada, contacta con el equipo de SocialFECEM.",
+        "links": [
+          {
+            "label": "socialfecem@unizar.es",
+            "url": "mailto:socialfecem@unizar.es"
+          }
+        ],
+        "local": false,
+        "private": true
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "turnos": [
+      {
+        "question": "Necesito dos contactos, el correo oficial del proyecto y el de quien tramita las prácticas, y la web principal de SocialFECEM.",
+        "answer": "La dirección oficial de SocialFECEM es https://socialfecem.unizar.es/\n\nCorreo oficial de SocialFECEM: socialfecem@unizar.es. Para tramitar prácticas, contacta con UNIVERSA en universa@unizar.es. La web principal de SocialFECEM se adjunta.",
+        "links": [
+          {
+            "label": "Prácticas de estudiantes · UNIVERSA",
+            "url": "https://universa.unizar.es/estudiantes/practicas-de-estudiante"
+          },
+          {
+            "label": "UNIVERSA · Orientación y Empleo",
+            "url": "https://universa.unizar.es/"
+          },
+          {
+            "label": "Reglamento de SocialFECEM · Facultad (2022)",
+            "url": "https://fecem.unizar.es/reglamento-socialfecem-0"
+          },
+          {
+            "label": "socialfecem@unizar.es",
+            "url": "mailto:socialfecem@unizar.es"
+          },
+          {
+            "label": "Escribir a UNIVERSA",
+            "url": "mailto:universa@unizar.es"
+          }
+        ],
+        "local": false,
+        "notice": "No he podido comprobar todas las fuentes. Confirma las condiciones vigentes con el organismo responsable."
+      }
+    ]
+  },
+  {
+    "id": "B03",
+    "turnos": [
+      {
+        "question": "¿Hay que pasarle dinero a la chica que acogemos? Hablo de lo que le abonaría nuestra entidad durante sus prácticas de estudiante.",
+        "answer": "No es obligatorio pagarle: la entidad puede ofrecer una bolsa o ayuda al estudio. Si la ofrece, indicad en la oferta el importe bruto mensual. Confirmad si habrá remuneración y acordad las condiciones finales con la estudiante seleccionada antes de comunicarlas a UNIVERSA.",
+        "links": [
+          {
+            "label": "Publicar ofertas y ver candidaturas · UNIVERSA (PDF)",
+            "url": "https://universa.unizar.es/sites/universa/files/archivos/practicasestudiantes/manual_portal_introducir_ofertas_y_ver_cvs_20_sept_24.pdf"
+          },
+          {
+            "label": "Prácticas de estudiantes · UNIVERSA",
+            "url": "https://universa.unizar.es/estudiantes/practicas-de-estudiante"
+          },
+          {
+            "label": "Cómo solicitar estudiantes · UNIVERSA",
+            "url": "https://universa.unizar.es/entidades-colaboradoras/como-solicitar-una-estudiante-en-practicas"
+          }
+        ],
+        "local": false
+      }
+    ]
+  }
+]

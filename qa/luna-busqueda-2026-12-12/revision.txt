@@ -1,0 +1,29 @@
+A01-cb55718 P Da condiciones y tareas sobre reciclaje, pero no adapta el trabajo al desperdicio de comida.
+A04-9e3d81b I Trata de la validación del alta de la entidad. La pregunta es sobre la visibilidad de una oferta.
+A06-0d4c55c P Recuerda formalizar el anexo antes de empezar, pero no menciona el preaviso mínimo.
+A06-b962bb7 C Da el plazo mínimo de una semana y exige formalizar el anexo antes de incorporarse.
+A06-ec9d95b P Menciona que hay que formalizar el anexo antes de empezar. Omite el plazo y mezcla las dos perspectivas.
+A08-553234e P Da una distinción general y añade indicaciones al estudiante, sin aplicarla al abandono de socios.
+B05-55911ed C Identifica el posible cargo por una modificación del anexo a solicitud de la entidad.
+F09-68d0506 I No aclara si el plazo de Economía se cuenta desde el comienzo o el final del depósito.
+K06-6446f7c C Da la decisión de la entidad y el preaviso de una semana, aunque cambia al punto de vista del estudiante en la segunda parte.
+K10-3d96911 C Delimita el efecto de la inscripción y descarta el reconocimiento automático.
+D01-372c3fb P Da acceso a SIGMA, pero no distingue explícitamente el portal de empresa.
+D10-0518a13 C Explica cómo ver los dos documentos en TFEPE. Incluye además información de la entidad.
+E01-2e0369c C Exige una necesidad real y la vinculación formal al proyecto.
+F09-70c68e1 I Pide escoger el trámite cuando ya se ha concretado la consulta de depósito.
+F09-b2358d3 I Contesta sobre la duración de prácticas y estancias en lugar del depósito.
+G03-382d4b3 C Exige trabajo con una entidad y una necesidad real, lo que excluye el caso inventado.
+G07-7eb1124 P Identifica al comité académico y omite cuántos profesores lo forman.
+G10-209373c C Indica que hay que preguntar previamente a coordinación y proporciona el contacto.
+I06-28b34ce I Enumera otros trabajos sin aportar el registro de Baby Grains.
+I07-28b34ce I Da una selección general en la que no aparece el ejemplo solicitado de FAIM.
+I09-28b34ce I La selección no identifica el caso documentado de la protectora de 2022.
+J07-e74fc5a C Identifica el acceso de empresa para cumplimentar el cuestionario de la entidad.
+J09-70c68e1 I Pide reformular y pierde la consulta anterior sobre cuándo entregar la memoria.
+K02-07110f3 P Solo explica la ayuda a la persona en prácticas, sin resolver los otros flujos de dinero.
+K02-c59e9f8 C Distingue la gestión, la ayuda al alumno y la petición de dinero para acogerlo.
+K06-54fc007 P Identifica a quien decide las entrevistas pero omite el preaviso de una semana.
+G10-eb4af71 C Incluye el contacto y recomienda comprobar primero si ya existe la relación con la entidad.
+H08-7993fce C Distingue ofertas publicadas y autocandidatura y confirma el papel de UNIVERSA.
+J09-13168aa I Da el calendario general de depósito sin el criterio específico de MIM sobre los días lectivos.

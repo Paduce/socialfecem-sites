@@ -1,0 +1,260 @@
+{
+ "ca9ae363c59cee1ffa588dfaabbc3b0cafbfeec2dd9a1af1c66eaf242e131972": {
+  "destino": "estudiante",
+  "fichas": [
+   "combinacion",
+   "convenioTfg"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "4701e801a437ae82cc9f366c9ffc3aef2aa794eb38ca76eb399ba4f62b784615": {
+  "destino": "estudiante",
+  "fichas": [
+   "convenioTfg"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "f85fd6849863cbaa8cdf829c8f97c28b90c95af16669c2a2b57f2b2fe6711776": {
+  "destino": "estudiante",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "78a03b437704b94325d6cc7c028a9351b3e3c2f455b7486a3ea6b9e812420bd0": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "dc0d0293d37c925468235191bf4901190e3e055785b64731f5824b0e87a6d7f9": {
+  "bloques": [
+   "B"
+  ]
+ },
+ "137eca64d3e48d4f31e5677cf27a1d04989035ebbdbc4607b305e4ebf490865d": {
+  "destino": "estudiante",
+  "fichas": [
+   "estanciaHoras"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "43a0c8c5ef8e23ba5526ad396db35d5807b84845e1cdda38c3f9ef924631f398": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "8c618e11a2fee9cbbc228d09ba43699cdd88632b487906b967868bf01dedfd84": {
+  "destino": "estudiante",
+  "fichas": [
+   "convenioTfg",
+   "estancia"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "1e2c598546c5b7d22f0f908bb88e22311f05985f539988a875d6fd3b6545bf97": {
+  "destino": "estudiante",
+  "fichas": [
+   "convenioTfg"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "6acbddd70d11226091c935f98f0886f7d7de283fc0501b70de1b040dfac09c44": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "07004e06962624f963d791e660fd1509749412ede420845bf1a6c3a8bc79c795": {
+  "bloques": [
+   "B"
+  ]
+ },
+ "2b1f5dd3b9e6ec870d7312d9cd7b66f76ab97dbaf4f71ee6d47e171d5a17e58d": {
+  "destino": "general",
+  "fichas": [
+   "experiencias"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "6bd4a8bcb24556fcfd9a77fe76d09f01c4f2f9d3e701f2fc8ef4eb8e6f32ed58": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "36dae828b7d4890e4baacac71a6e3368501b2bc98b5d05c180817409e0611d40": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "1a4d2332d1e4384fd580765e9e97de54f8786a65cb6bff526b42ed92c1df3361": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "43f7430d7afe3271ae09221ed33dda0e956fbe0a9347cd26cbe2295dfa143b1a": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "dfd6630f42c99f17a130fd52dec359cc8778432f1ba66657446d5346e14c4026": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "52d4c48a20b03ee6ec80536b48c24c43c6679b62b0f5f4f0a1c91e4e24161563": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "fe8820ef589e38b70a77d834cbdbf9c2cd79a81210e7cac147f38a37f43e7013": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "bbe498ad281517ee1dc20a08de84d1b9a16eef57c98178408afa9144f19a56d2": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "fa3907c0f82b7ef76e2f577c9582092bd3331fbe45922294045a282277049139": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "1efb52ff89cc2c921139983f4b45e5b6f4f625755e8ff7647f1b57f38295fc23": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "64484f2d4f80fed64290dffe2b15e401b3f949f7ebf43e78021e58fc66f2c1d0": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "a0ae0c51cde2c659efb49271eda72d12277c4fb894387b1856c74089d175be3c": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "c6720898801f7472208451cddff299f37ac4a94394de67f0ed9adda239635f05": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "3095674b53986efc8a07c6c6d510af0e487414a9cddcded96b34f5c784b3724d": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "6c9102383d3bc0241a9c883591379263ce9e8d57b1ce2a042fbcb9d7e2574bd2": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "2736bad30dd39d0b11c74a337ed08bcf6fb7dff9de685d6a57ef28348f4da695": {
+  "destino": "estudiante",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "b87e0af4dc5d58f84262edf9297ccf2b76c80616e2d1b5f82adaa281671a55b7": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "64e75d349f48a9b94b211051773014a5274ca743d8b31d360df856bacde34335": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "15986a3bbd318d5102b77a909880fa38f99b7350259cc01fcb838426e89c91ac": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "118be3d9eca951c2ef221e88deb888dc8fdbb44bf69f05f2e22aa5c386e9398b": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "dbb025396ca04e1d917895796a8667621509fb5124c8fd4d42b701471cfcacfe": {
+  "destino": "general",
+  "fichas": [
+   "clases"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "e4edb0ecce3702403a3f5f0a6d70e9cf41eccd2c5e67ebfdbc097ee09a787f51": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "79be771c6555792380facc2445be320ca23979e3c6331a7768ead4dedf25d9a3": {
+  "destino": "entidad",
+  "fichas": [
+   "convenioTfg"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "0c724d1b06eeabe65392f1026b222834270b267b319086510a763e12b2e1e3d8": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "81841b4f0079028f9c96b7b50f53f95334b412d082443b3385008b74037cb396": {
+  "destino": "estudiante",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "beaa7b4ad9430531570725a3db5294ebe7382d210f89d30fc8724c6fb8de019b": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "b07e9fc84ad45dadeff2c4fa99480b1daae039050b75e0a50e7a1ce336cb44bb": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "11369048008c773e47b9de76edbcf73096749664b4e4aac2603a6e72ed988f20": {
+  "bloques": [
+   "A"
+  ]
+ }
+}

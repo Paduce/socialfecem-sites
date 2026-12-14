@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Comparación de respuestas · SocialFECEM</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #193448;
+      background: #f3f6f8;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+    }
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 32px 22px 80px;
+    }
+    header {
+      border-top: 5px solid #165280;
+    }
+    h1,
+    h2,
+    h3 {
+      line-height: 1.2;
+      margin: 12px 0;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+      letter-spacing: -0.04em;
+    }
+    h2 {
+      font-size: 1.25rem;
+    }
+    h3 {
+      font-size: 1rem;
+    }
+    p {
+      max-width: 88ch;
+      margin: 8px 0;
+    }
+    small,
+    footer {
+      color: #466276;
+      font-size: 0.87rem;
+    }
+    header small {
+      display: block;
+      font-weight: bold;
+      margin-top: 16px;
+      letter-spacing: 0.04em;
+    }
+    a {
+      color: #075888;
+    }
+    a:hover {
+      color: #103953;
+    }
+    details,
+    section {
+      margin: 14px 0;
+      background: white;
+      border: 1px solid #d7e1e7;
+      border-radius: 10px;
+    }
+    section {
+      padding: 16px 20px;
+      overflow: auto;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      padding: 14px 18px;
+    }
+    summary:hover {
+      color: #00699e;
+    }
+    article {
+      padding: 0 18px 16px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    th,
+    td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #dee7ed;
+    }
+    th:first-child,
+    td:first-child {
+      text-align: left;
+      padding-left: 0;
+    }
+    td:last-child {
+      font-weight: 700;
+    }
+    form {
+      display: flex;
+      gap: 10px;
+      margin: 22px 0 8px;
+      flex-wrap: wrap;
+    }
+    input,
+    select {
+      font: inherit;
+      padding: 9px;
+      color: inherit;
+      background: white;
+      border: 1px solid #9bb2c0;
+      border-radius: 6px;
+      max-width: 100%;
+    }
+    input {
+      flex: 1 1 260px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+    .respuesta {
+      padding: 14px;
+      background: #f2f6f9;
+      overflow-wrap: anywhere;
+      border-radius: 5px;
+    }
+    .respuesta p {
+      white-space: pre-wrap;
+    }
+    .respuesta a {
+      display: block;
+      font-size: 0.9em;
+    }
+    .ok {
+      color: #106448;
+    }
+    .error {
+      color: #9a400c;
+    }
+    .tag {
+      font-size: 0.85rem;
+      font-weight: 650;
+      margin: 0 8px 0 4px;
+    }
+    footer {
+      margin-top: 20px;
+    }
+    @media (max-width: 760px) {
+      main {
+        padding: 18px 12px;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      article,
+      section {
+        padding: 12px;
+      }
+      summary {
+        padding: 13px;
+      }
+      select {
+        width: 100%;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <small>SOCIALFECEM · EVALUACIÓN INTERNA · 12 DE DICIEMBRE DE 2026</small>
+      <h1>¿Resuelve el chat la consulta completa?</h1>
+      <p>
+        Compara lo que recibe una persona con la guía local y con Luna. Abre cada caso para inspeccionar el
+        contexto, los textos, los enlaces y los criterios que faltan.
+      </p>
+    </header>
+    <section>
+      <h2>Casos que cumplen los criterios automáticos</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Grupo</th>
+            <th>Casos</th>
+            <th>Guía local</th>
+            <th>Selección</th>
+            <th>Adaptación</th>
+            <th>Final</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <p id="alcance"></p>
+    </section>
+    <details>
+      <summary>Cómo se hizo la comparación y qué límites tiene</summary>
+      <article>
+        <p>
+          Las preguntas son ficticias. Cada caso empieza con una conversación vacía. Se puntúa el último turno
+          por contenido mínimo, expresiones excluidas, enlaces, longitud y privacidad. Una respuesta puede
+          superar el control y equivocarse de interlocutor, o fallarlo por usar una paráfrasis. El control de
+          las 75 fuentes institucionales se hizo aparte.
+        </p>
+        <p>
+          La selección reúne fichas del catálogo. La adaptación aplica ejemplos, cálculos y formato. La
+          respuesta final incorpora los controles de destinatario y el contraste de alternativas cuando
+          procede. Estas tres columnas comparten las decisiones registradas del modelo y el contexto de la
+          conversación final. Los filtros de privacidad, las presentaciones y los saludos pueden resolverse
+          sin llamada al modelo.
+        </p>
+        <p>
+          Los 560 casos históricos ya se usaron para ajustar la guía. Antes de modificar el selector se
+          fijaron 36 preguntas nuevas y, tras el primer ensayo, otras 24. En el primer uso de cada muestra, el
+          sistema pasó 33 de 36 y 23 de 24 respectivamente. Después se revisaron los fallos. La tabla recoge
+          la reproducción posterior a esas correcciones. No estima la precisión sobre estudiantes reales.
+        </p>
+        <p>
+          En N27, «Marketing» puede ser la titulación o el tema. Se solicita el grado antes de dar el plazo.
+          Al elegir MIM en el navegador se obtuvo la respuesta específica del plan 450. El control original
+          exige esa información en el primer turno y se conserva como pendiente.
+        </p>
+        <p>
+          En una tanda en vivo de 16 consultas de pago, 15 cumplieron los controles. Una pregunta sobre una
+          cuota de admisión recibió una salida genérica. En cuatro repeticiones posteriores se interpretó
+          bien. Una nueva ejecución del modelo puede producir resultados diferentes.
+        </p>
+      </article>
+    </details>
+    <form onsubmit="return false">
+      <input
+        type="search"
+        placeholder="Buscar una duda, un código o una ficha…"
+        aria-label="Buscar casos"
+        id="buscar"
+      />
+      <select aria-label="Filtrar por grupo" id="grupo">
+        <option value="">Todos los grupos</option>
+        <option value="nuevas">60 preguntas añadidas</option>
+      </select>
+      <select aria-label="Filtrar por resultado" id="estado">
+        <option value="">Todos los resultados</option>
+        <option value="ganan">Mejoran con Luna</option>
+        <option value="fallan">Pendientes en la final</option>
+        <option value="difieren">Cambia la respuesta</option>
+        <option value="varias">Más de una ficha</option>
+      </select>
+    </form>
+    <small id="cuenta" role="status"></small>
+    <div id="lista"></div>
+    <footer>
+      Revisión local de SocialFECEM · Este archivo funciona sin conexión. Los enlaces a las fuentes se abren
+      aparte.
+    </footer>
+  </main>
+  <script type="application/json" id="datos">
+    <!--DATOS-->
+  </script>
+  <script>
+    const $ = (id) => document.getElementById(id)
+    const { filas, textos, enlaces } = JSON.parse($('datos').textContent)
+    const grupos = {
+      original: 'Original',
+      desarrollo: 'Desarrollo',
+      reserva: 'Reserva',
+      contraste: 'Contraste',
+      cruces: 'Cruces',
+      ineditas: 'Primera muestra',
+      reservaLuna: 'Segunda muestra',
+    }
+    const modos = {
+      local: 'Guía local',
+      seleccion: 'Selección',
+      personalizada: 'Adaptación',
+      final: 'Respuesta final',
+    }
+    const nuevo = (r) => ['ineditas', 'reservaLuna'].includes(r.grupo)
+    function add(parent, tag, text, cls) {
+      const el = document.createElement(tag)
+      if (text) el.textContent = text
+      if (cls) el.className = cls
+      parent.append(el)
+      return el
+    }
+    for (const [g, label] of Object.entries(grupos)) add($('grupo'), 'option', label).value = g
+    const ok = (r) => !r.faltan.length
+    for (const [nombre, rows] of [
+      ['Histórico', filas.filter((r) => !nuevo(r))],
+      ['Primera muestra', filas.filter((r) => r.grupo === 'ineditas')],
+      ['Segunda muestra', filas.filter((r) => r.grupo === 'reservaLuna')],
+      ['Total', filas],
+    ]) {
+      const tr = add(document.querySelector('tbody'), 'tr')
+      for (const val of [
+        nombre,
+        rows.length,
+        ...Object.keys(modos).map((m) => rows.filter((r) => ok(r[m])).length),
+      ])
+        add(tr, 'td', String(val))
+    }
+    $('alcance').textContent =
+      'En ' +
+      filas.filter((r) => r.turno.seleccion).length +
+      ' de los ' +
+      filas.length +
+      ' casos, el turno final utiliza una selección de Luna. Los demás se resuelven directamente.'
+    function respuesta(parent, f, key) {
+      const r = f[key],
+        div = add(parent, 'div', null, 'respuesta')
+      add(div, 'h3', modos[key])
+      add(
+        div,
+        'small',
+        ok(r) ? 'Cumple los criterios' : 'Revisar · ' + r.faltan.join(' · '),
+        ok(r) ? 'ok' : 'error',
+      )
+      add(div, 'p', textos[r.texto])
+      for (const id of r.refs) {
+        const [nombre, url] = enlaces[id],
+          a = add(div, 'a', nombre + ' ↗')
+        a.href = url
+        a.target = '_blank'
+        a.rel = 'noopener noreferrer'
+      }
+    }
+    function mostrar(f, d) {
+      const a = add(d, 'article')
+      add(a, 'small', grupos[f.grupo] + ' · ' + f.origen)
+      if (f.preguntas.length > 1) add(a, 'p', f.preguntas.join(' → '))
+      const t = f.turno
+      if (t.seleccion) {
+        add(
+          a,
+          'p',
+          'Destinatario · ' +
+            t.seleccion.destino +
+            '  /  Fichas iniciales · ' +
+            t.primera.fichas.join(' + ') +
+            '  /  Fichas finales · ' +
+            t.seleccion.fichas.join(' + '),
+        )
+      } else add(a, 'p', 'Respuesta directa sin clasificador')
+      const grid = add(a, 'div', null, 'grid')
+      respuesta(grid, f, 'local')
+      respuesta(grid, f, 'final')
+      if (t.seleccion) {
+        const mas = add(a, 'details')
+        add(mas, 'summary', 'Ver los pasos intermedios')
+        const otras = add(mas, 'article', null, 'grid')
+        respuesta(otras, f, 'seleccion')
+        respuesta(otras, f, 'personalizada')
+      }
+    }
+    const normal = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
+    function actualizar() {
+      const q = normal($('buscar').value),
+        g = $('grupo').value,
+        e = $('estado').value
+      const items = filas.filter((r) => {
+        if (g && (g === 'nuevas' ? !nuevo(r) : g !== r.grupo)) return false
+        if (e === 'ganan' && (ok(r.local) || !ok(r.final))) return false
+        if (e === 'fallan' && ok(r.final)) return false
+        if (e === 'difieren' && r.local.texto === r.final.texto) return false
+        if (e === 'varias' && !(r.turno.seleccion?.fichas.length > 1)) return false
+        return (
+          !q ||
+          normal(
+            [
+              r.id,
+              ...r.preguntas,
+              r.origen,
+              r.turno.seleccion?.fichas.join(' '),
+              textos[r.final.texto],
+              textos[r.local.texto],
+            ].join(' '),
+          ).includes(q)
+        )
+      })
+      $('cuenta').textContent = items.length + ' de ' + filas.length + ' casos'
+      const list = document.createDocumentFragment()
+      for (const r of items) {
+        const d = add(list, 'details'),
+          s = add(d, 'summary')
+        const estado = ok(r.final) ? (ok(r.local) ? 'Cumple' : 'Mejora') : 'Revisar'
+        add(s, 'span', r.id + ' · ' + estado, 'tag ' + (ok(r.final) ? 'ok' : 'error'))
+        s.append(r.preguntas.at(-1))
+        d.addEventListener('toggle', () => {
+          if (d.open && !d.querySelector('article')) mostrar(r, d)
+        })
+      }
+      $('lista').replaceChildren(list)
+    }
+    document.querySelector('form').addEventListener('input', actualizar)
+    actualizar()
+  </script>
+</html>

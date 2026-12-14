@@ -1,0 +1,48 @@
+[
+  {
+    "question": "SOY ENTIDAD. en social fecem de unizar cómo puedo definir unas prácticas? tiene coste para la entidad?",
+    "answer": "Definid una necesidad social concreta, a quién beneficia y qué aprenderá el estudiante. Preparad un título que incluya «SocialFECEM», una descripción y entre 3 y 6 tareas formativas. Añadid titulaciones, modalidad, fechas, horario, horas, lugar, tutor y, si corresponde, ayuda económica. Comprobad con UNIVERSA si hay convenio vigente; después, enviadle la oferta para validación. La entidad selecciona a la persona y la práctica debe formalizarse antes de empezar.\n\nEl coste de gestión depende de la modalidad: las prácticas curriculares están exentas si el estudiante está matriculado en la asignatura; las extracurriculares tienen indicada una tarifa de 50 € más IVA por Anexo I. La tarifa de 2026-27 está pendiente de actualización y puede haber exenciones para ciertas entidades sin ánimo de lucro. Confirma el importe y si te corresponde una exención con UNIVERSA, en universa@unizar.es. La ayuda económica al estudiante y la cotización se valoran aparte. Para orientación sobre SocialFECEM: socialfecem@unizar.es.",
+    "links": [
+      {
+        "label": "Cómo solicitar estudiantes · UNIVERSA",
+        "url": "https://universa.unizar.es/entidades-colaboradoras/como-solicitar-una-estudiante-en-practicas"
+      },
+      {
+        "label": "Gastos de gestión y matrícula · UNIVERSA",
+        "url": "https://universa.unizar.es/estudiantes/tengo-candidato"
+      },
+      {
+        "label": "https://socialfecem.unizar.es/",
+        "url": "https://socialfecem.unizar.es/"
+      },
+      {
+        "label": "socialfecem@unizar.es",
+        "url": "mailto:socialfecem@unizar.es"
+      }
+    ],
+    "local": false
+  },
+  {
+    "question": "Y si no la remuneramos, ¿quién la da de alta?",
+    "answer": "Si las prácticas no son remuneradas, quién asume el alta depende de la cláusula séptima del convenio firmado: en el modelo 1, la entidad; en el modelo 2, la Universidad de Zaragoza. Comprobad qué modelo tenéis y confirmadlo con UNIVERSA en universa@unizar.es. El alta y la cotización son distintas del seguro de accidentes.",
+    "links": [
+      {
+        "label": "Normativa y modelos de convenio · UNIVERSA",
+        "url": "https://universa.unizar.es/normativa"
+      },
+      {
+        "label": "Cómo solicitar estudiantes · UNIVERSA",
+        "url": "https://universa.unizar.es/entidades-colaboradoras/como-solicitar-una-estudiante-en-practicas"
+      },
+      {
+        "label": "Convenio · Modelo 1 de UNIVERSA (PDF)",
+        "url": "https://universa.unizar.es/sites/universa/files/archivos/Normativa/modelo_1_cce_entidad_asume_la_ss_gestion_convenios.pdf"
+      },
+      {
+        "label": "Convenio · Modelo 2 de UNIVERSA (PDF)",
+        "url": "https://universa.unizar.es/sites/universa/files/archivos/Normativa/modelo_2_cce_unizar_asume_pago_no_remuneradas_gestion_convenios.pdf"
+      }
+    ],
+    "local": false
+  }
+]

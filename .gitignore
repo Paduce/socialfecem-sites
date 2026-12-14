@@ -1,0 +1,20 @@
+.env*
+!.env.example
+CONTENIDOS SOCIAL FECEM/
+.DS_Store
+node_modules/
+
+dist/
+.local-tools/
+.demo-url
+*.zip
+*.tar.gz
+*.log
+*.pem
+*.key
+.npmrc
+__pycache__/
+*.pyc
+*.docx
+*.xlsx
+*.pdf

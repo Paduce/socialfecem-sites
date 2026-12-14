@@ -1,0 +1,326 @@
+{
+ "678a6fc3cc76c6dc73406ec9d2ee8f3786b5ae1220ae18eefda0c83677177bda": {
+  "destino": "general",
+  "fichas": [
+   "indicadores"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "7e02b09fd17769fe9088d55e108fa1dfc16cdfdd2dc9b942be9fb1d2e7237ed2": {
+  "destino": "general",
+  "fichas": [
+   "indicadores"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "0e233101abd1c8574f9421d3806370d9655ce76c6f2e42d36a210559cc2f0b3e": {
+  "destino": "general",
+  "fichas": [
+   "estructura"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "baa3d0dec43d022d83446b57ddc2e09e0b6665810aeaeb61e7b09d3917ffb162": {
+  "destino": "general",
+  "fichas": [
+   "dfa"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "b4a5277ae4ef92455e9f72db94756554dc44305ec160f10a68d15c86f59f3a43": {
+  "destino": "general",
+  "fichas": [
+   "infancia"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "563a7b4e62bc956d39fded90b4f4f47a1a51d6c4cc20de38da751624f1db3a46": {
+  "destino": "general",
+  "fichas": [
+   "latido"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "e51c7173b507c30d59218d8acbbdcd437885141a1db37423818eadd567ffdb1e": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "e698eddd0a479b3731d101deaad585cc47b58dc4bdc65b84184d9cc2f8aa4b28": {
+  "destino": "general",
+  "fichas": [
+   "indicadores"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "887141c711a4073ff4c236b987963d1848da40e9480ea89884834d2226bfcdb7": {
+  "destino": "general",
+  "fichas": [
+   "latido"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "7179997d4f06eff47b3740d498c271502a05bd89f3b388039b4b19facdaf3885": {
+  "destino": "docente",
+  "fichas": [
+   "documentacionTutor"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "cf17a40f1e208d599f1fd85e1b6eadda3e77ad68f9f288dd7891b3f3126d8b28": {
+  "destino": "estudiante",
+  "fichas": [
+   "matricula"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "68fa941b68b92426ce2305e69dcce01930e44ddfcc2355be6d1171f03ad5bd06": {
+  "destino": "docente",
+  "fichas": [
+   "documentacionTutor"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "43d31e69f89461b406bb5cbb78a9d124a12a2b7f33eabc3cd645bc7e5f2729c4": {
+  "destino": "general",
+  "fichas": [
+   "latido"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "dc2a3fdb0794088726536cdfa2c6b4f2896d5a990015df5aeec43294b480847f": {
+  "destino": "estudiante",
+  "fichas": [
+   "matricula"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "b85ea3a098401dbf93ee16ab146d733a93625c4c3b02137281f700551ef6e632": {
+  "destino": "docente",
+  "fichas": [
+   "documentacionTutor"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "0750a6e6469b3d736a801c1940104dec6dfad0bce64023a8823e9f42f97a5b81": {
+  "destino": "estudiante",
+  "fichas": [
+   "estanciaHoras"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "5a6dd79ccd94155a52d4e29bb3e95be50ec239632873ed24bfbb890d7f3b5ab7": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "db6f24f798d769ec6d9056046cf24320c6651160cde08faef798af7ef6b00139": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "4ffb462b69da0b329e3bd0ed18d596333d1b50631f87b6977be1f0ce5bd3be52": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "fbe4b297322f40fac9726c26ecba41a0cd33d03735876d86bdc298a50bb8347a": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "47a5e7bf1f5b70c975ae8fd8b59b15a3d05721c2198b40d96ef3ebc8805fbc91": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "6c532c0ce0b7890c6d425fad6cddeeb9cb48f73dacaa9f1f76181f79fc71af21": {
+  "destino": "general",
+  "fichas": [
+   "experiencias"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "35bf859fb13b9bffa1956efa6b72544986e3bfd2a65d498a4425bc7a6ae44c93": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "a5efd561c38ed1fdf19160c34eb999fe01572fe40027708a78d1b002934cbcd2": {
+  "destino": "general",
+  "fichas": [
+   "dfa"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "fa06e575257b579af8dde7407e982e6b845e9310d78c1127035dfa774c1ed10f": {
+  "destino": "general",
+  "fichas": [
+   "latido"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "fb6ed8049a68422412c778efe3daf9da4f7285420ad79cf6ca8626164a2ec6ad": {
+  "destino": "general",
+  "fichas": [
+   "latido"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "0e84d3dc4b03725b1df0b564302d3fdec077f237f792c9a677a7223743692dbd": {
+  "destino": "general",
+  "fichas": [
+   "fases"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "25e30fbca793321129415a1e03ff7bbce057a7fd2140924ccbcf91a634c750cf": {
+  "destino": "docente",
+  "fichas": [
+   "documentacionTutor",
+   "calificaciones"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "64e3ffaaa10ebcce611d1f5fea6ae1757282b75a6b0391e6462ee66d2f293f82": {
+  "destino": "general",
+  "fichas": [
+   "infancia"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "89a859086b48343b0264343bd43821498794f32172a1fd64b41617d8baab6334": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "784a480022289784c158175aa8e190343ce0ee8a25055d5e93e4e7e667a22412": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "236e86aec34fa873d88d0c1ab362fd0eab453e27d19db1759c4a7236d6930aff": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "32a7039db00e1ad82c90728befd28803f40c3bc3dd7b497e16bca54897b82564": {
+  "destino": "general",
+  "fichas": [
+   "latido"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "15637bec21bb7c8820937cf22b61483e7d25a536cce6d8d7016df68d09ce82b9": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "5d354a07b33dc4309de8f6e7fdcebdca742cf659249d3480c7a6d4396ea52959": {
+  "destino": "estudiante",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "07ca57704b4fe51905ced836839380b0700da1f248f7bfac2e583480010bf99e": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "4367ee70ab02fec6ea8efad8ea5c2587b26932b50866d45d4a4de603390ff853": {
+  "destino": "general",
+  "fichas": [
+   "latido"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "fc1438a58205d22e1904590ea39999ee6655da849fa49d8ea70e4f0f74940854": {
+  "destino": "general",
+  "fichas": [
+   "indicadores"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "f3f63e170751a7c170044a80e552958f4222ae15768821f66759f194c5c4e334": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "6d4f406504450a065bee0157b08f0c686ffe1e90192a0100c6f6d5368c594132": {
+  "destino": "estudiante",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "e1ec1b6d83b3d695dbba1d731c2f46a6b1574f03fc5066a14c4b126c3f909f22": {
+  "destino": "general",
+  "fichas": [
+   "infancia"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "11fd3985194535e7c16678f72249a46f6602f0e9c9225434e45dbfb89a9d7461": {
+  "destino": "general",
+  "fichas": [
+   "detalle"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "c5b14d74785fdb686139a32aa73c9f3d6c2b02ac9baea53d2de610e62450361e": {
+  "destino": "general",
+  "fichas": [
+   "trabajos"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "ee9770ca4f53fe70dae825e725f524101aec59e3773d1790b4d9d95cda58336d": {
+  "bloques": [
+   "A"
+  ]
+ },
+ "37d9392744d147f1b9bd28d5f8dcd9ad78ca2bb047d31306775adc2560e7dcf7": {
+  "destino": "general",
+  "fichas": [
+   "infancia"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "8e5f751beef2211397e667531091fe953b8474bead1265b925b1a1f2c4afbf07": {
+  "destino": "general",
+  "fichas": [
+   "infancia"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "92edc89e2b1af956d4c9259e1022728e3b09693169e2e7f56b5cee10ea05e371": {
+  "destino": "general",
+  "fichas": [
+   "infancia"
+  ],
+  "ejemplo": "ninguno"
+ }
+}

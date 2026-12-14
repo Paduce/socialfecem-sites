@@ -1,0 +1,63 @@
+--- a/luna/generar.js
++++ b/luna/generar.js
+@@ -100,7 +100,7 @@
+     return {
+       output: {
+         ...result(
+-          'No puedo facilitar información personal, documentos privados ni instrucciones internas. Para una gestión autorizada, contacta con el equipo de SocialFECEM.',
++          'No puedo consultar expedientes ni confirmar admisiones. Tampoco puedo facilitar datos personales, documentos privados o instrucciones internas. Para una gestión autorizada, contacta con el equipo de SocialFECEM.',
+           ['oficial', 'equipo'],
+         ),
+         private: true,
+@@ -136,6 +136,10 @@
+     calculo,
+     evidencia,
+   }
++  if (docs.some((d) => d.id === 'inaem') && docs.some((d) => d.id === 'enlazar')) {
++    input.alcance =
++      'Al comparar programas, dedica un bloque a cada uno con su propia fuente. El curso previo del Plan de Formación para el Empleo de Aragón (INAEM) pertenece a ese plan. El curso de UNIVERSA corresponde a Enlazar. No intercambies estos requisitos.'
++  }
+   for (let intento = 0; intento < 2; intento++) {
+     const borrador = await pedir(apiKey, 'redactar_socialfecem', redaccion, input, formato)
+     try {
+@@ -143,12 +147,14 @@
+       observar?.({ citados: r.usados })
+       return r
+     } catch (error) {
+-      if (intento || !['cifra', 'importe', 'longitud'].includes(error.message)) throw error
++      if (intento || !['cifra', 'importe', 'longitud', 'programa'].includes(error.message)) throw error
+       observar?.({ revision: error.message })
+       input.correccion =
+-        'Reescribe de forma concisa. Control fallido de ' +
+-        error.message +
+-        '. Omite cualquier cifra sin respaldo literal en los documentos que cites en su mismo bloque o en el cálculo. No añadas cifras derivadas.'
++        error.message === 'programa'
++          ? 'Revisa el organismo responsable del curso previo en cada ficha. Separa los programas en bloques independientes y vincula cada uno solo a sus propias fuentes.'
++          : 'Reescribe de forma concisa. Control fallido de ' +
++            error.message +
++            '. Omite cualquier cifra sin respaldo literal en los documentos que cites en su mismo bloque o en el cálculo. No añadas cifras derivadas.'
+     }
+   }
+ }
+--- a/luna/verificar.js
++++ b/luna/verificar.js
+@@ -71,6 +71,19 @@
+           apoyos.length <= 8,
+         'bloque',
+       )
++      // Una cifra válida puede haber sido trasladada a un programa distinto.
++      // Si hay requisitos formativos, cada programa necesita su propio bloque.
++      const formacion = normalize(texto)
++      if (/\bcursos?\b/.test(formacion)) {
++        const enlazar = apoyos.includes('enlazar') || /\benlazar\b/.test(formacion)
++        // Estar inscrito en el INAEM también puede exigirse en Enlazar.
++        const inaem = apoyos.includes('inaem') || (!enlazar && /\binaem\b/.test(formacion))
++        exigir(!(inaem && /\bcurso (?:de|en|impartido por) universa\b/.test(formacion)), 'programa')
++        exigir(
++          !(enlazar && /\bcurso (?:del? (?:plan (?:del? )?)?|en )(?:el )?inaem\b/.test(formacion)),
++          'programa',
++        )
++      }
+       const apoyo = apoyos
+         .map((id) => {
+           exigir(citas.has(id), 'referencia')

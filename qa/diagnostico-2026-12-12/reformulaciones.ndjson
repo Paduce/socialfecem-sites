@@ -1,0 +1,28 @@
+{"id":"A04","model":"gpt-6.2-sol","texto":"Si hoy publicamos una plaza de prácticas en SocialFECEM como entidad, ¿será visible de inmediato o tendrá que recibir algún visto bueno antes de aparecer?"}
+{"id":"A08","model":"gpt-6.2-sol","texto":"¿Para qué serviría un TFG y para qué serviría una práctica si nuestra asociación quiere estudiar por qué se van sus socios?"}
+{"id":"A04","model":"gpt-6-luna","texto":"Si somos una entidad y publicamos hoy una plaza de prácticas en SocialFECEM de la Universidad de Zaragoza, ¿queda visible de inmediato o debe pasar antes por algún visto bueno?"}
+{"id":"A06","model":"gpt-6.2-sol","texto":"En el marco de SocialFECEM de la Universidad de Zaragoza, una alumna acaba de aceptar hacer las prácticas con nosotros y queremos que empiece pasado mañana. ¿Estamos aún a tiempo de avisar a la Universidad para que pueda empezar ese día?"}
+{"id":"A06","model":"gpt-6-luna","texto":"Una alumna acaba de aceptar hacer prácticas con SocialFECEM y queremos que empiece pasado mañana. ¿Estamos a tiempo de avisar a la Universidad de Zaragoza?"}
+{"id":"A08","model":"gpt-6-luna","texto":"¿Qué finalidad tendría un TFG y cuál una práctica si nuestra asociación quiere estudiar por qué se marchan sus socios?"}
+{"id":"B03","model":"gpt-6.2-sol","texto":"¿Nuestra entidad tiene que abonarle algún importe a la estudiante que acogemos durante sus prácticas en el marco de SocialFECEM de la Universidad de Zaragoza?"}
+{"id":"B03","model":"gpt-6-luna","texto":"¿Debe nuestra entidad pagar alguna cantidad a la estudiante que acogemos durante sus prácticas?"}
+{"id":"B06","model":"gpt-6.2-sol","texto":"¿Se nos cobrará por corregir una errata en nuestro anexo de prácticas extracurriculares si el error fue del propio servicio y no nuestro?"}
+{"id":"B06","model":"gpt-6-luna","texto":"En SocialFECEM de la Universidad de Zaragoza, si el anexo de prácticas extracurriculares contiene una errata del propio servicio, no imputable a nosotros, ¿se nos cobra por corregirla?"}
+{"id":"C07","model":"gpt-6.2-sol","texto":"Si hago 267 horas extra en una empresa y otras 234 horas en otra, sin cambiar de curso, ¿qué efecto tiene cambiar de empresa en SocialFECEM? Cuando dices «¿me salva?», ¿qué límite o consecuencia quieres evitar?"}
+{"id":"C07","model":"gpt-6-luna","texto":"En SocialFECEM de la Universidad de Zaragoza, si hago 267 horas extra y otras 234 horas en otra empresa durante el mismo curso, ¿cambiar de empresa evita algún límite o consecuencia? ¿A qué te refieres con «me salva»?"}
+{"id":"F09","model":"gpt-6.2-sol","texto":"En Economía (código 27431), ¿los 15 días se cuentan desde la apertura del plazo de depósito del TFG o desde su cierre?"}
+{"id":"C10","model":"gpt-6-luna","texto":"En el acuerdo de SocialFECEM de la Universidad de Zaragoza figuran 420 horas extracurriculares y ya he realizado 185. ¿Hay un exceso de horas?"}
+{"id":"F09","model":"gpt-6-luna","texto":"En Economía (código 27431), ¿los 15 días asociados al depósito del TFG se cuentan desde que termina el plazo de depósito o desde que empieza?"}
+{"id":"I05","model":"gpt-6.2-sol","texto":"En SocialFECEM de la Universidad de Zaragoza, ¿qué grado realizó un análisis PESTEL sobre Sobrarbe, para qué entidad se hizo y en qué año?"}
+{"id":"C10","model":"gpt-6.2-sol","texto":"He realizado 185 horas extracurriculares de las 420 que figuran en el acuerdo. ¿He superado el número de horas previsto en el acuerdo?"}
+{"id":"I05","model":"gpt-6-luna","texto":"¿Qué grado realizó un análisis PESTEL sobre Sobrarbe, para qué entidad se hizo y en qué año?"}
+{"id":"I06","model":"gpt-6.2-sol","texto":"En el marco de SocialFECEM de la Universidad de Zaragoza, ¿Baby Grains fue un trabajo de FICO o de Marketing y con qué supermercado cooperativo se realizó?"}
+{"id":"I06","model":"gpt-6-luna","texto":"En SocialFECEM de la Universidad de Zaragoza, ¿Baby Grains fue un trabajo de FICO o de Marketing, y con qué supermercado cooperativo se realizó?"}
+{"id":"J04","model":"gpt-6.2-sol","texto":"En el programa SocialFECEM de la Universidad de Zaragoza, ya he realizado 325 horas de prácticas extracurriculares este curso. ¿Puedo hacer 190 horas más en otra ONG durante el mismo curso académico, hasta sumar 515 horas?"}
+{"id":"I07","model":"gpt-6.2-sol","texto":"¿Puedes identificar un Trabajo de Fin de Grado (TFG) real que trate sobre la infancia tutelada y utilice inteligencia artificial? Indica el año y la entidad, sin mencionar la autoría."}
+{"id":"J09","model":"gpt-6.2-sol","texto":"Soy de MIM, de la asignatura 27632. ¿Con cuánta antelación tengo que pasar la memoria del TFG a la dirección y se cuenta ese plazo igual que en ADE?"}
+{"id":"K03","model":"gpt-6.2-sol","texto":"En la consulta sobre SocialFECEM de la Universidad de Zaragoza, ¿qué se quiere firmar y a qué dos cosas se refiere la pregunta de si basta con firmar uno?"}
+{"id":"I07","model":"gpt-6-luna","texto":"En SocialFECEM de la Universidad de Zaragoza, ¿hay algún TFG real sobre inteligencia artificial e infancia tutelada? Me interesan el año y la entidad vinculada al trabajo, pero no la autoría. ¿Qué entidad quieres que se indique?"}
+{"id":"K03","model":"gpt-6-luna","texto":"En SocialFECEM, ¿a qué dos cosas te refieres y quieres saber si basta con una sola firma para ambas?"}
+{"id":"J09","model":"gpt-6-luna","texto":"En MIM, para la asignatura 27632, ¿con cuánta antelación hay que entregar la memoria del TFG a la dirección? ¿Se aplica el mismo plazo que en ADE?"}
+{"id":"J04","model":"gpt-6-luna","texto":"En SocialFECEM, si este curso ya he realizado 325 horas de prácticas extracurriculares en la Facultad y añado 190 horas en otra ONG sin cambiar de curso, ¿se acumularían las horas de ambas entidades y cuál sería el total computable?"}

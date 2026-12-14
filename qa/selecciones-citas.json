@@ -1,0 +1,70 @@
+{
+  "4e787309a18faac0f732f3370e2d53308cbf07d223b19274ac7fdbbf81c17049": {
+    "bloques": [
+      "A"
+    ]
+  },
+  "8034c28dcbb4b4ea4e7626f9cbc53bab4e08a44080553a1cc256d1fe4debba25": {
+    "destino": "general",
+    "fichas": [
+      "contactoGeneral"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "ef66bff03fee76072c82b1e086fce23d6a6d4a8daa6ee141fc41144fd58195de": {
+    "destino": "estudiante",
+    "fichas": [
+      "inscripcion"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "b829a9dad5763d039fa90a735dbc268c90fa2b1e5a9219dda14ce29e1dd3e0ec": {
+    "destino": "general",
+    "fichas": [
+      "contactoGeneral"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "54576819451cf154cf5194da00a5ad103bbfb407869a1b2248c8e2629dbff28e": {
+    "destino": "general",
+    "fichas": [
+      "contactoGeneral"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "a3574a776fa7b451f080a7f27fff71e7dff0a9468d391828113676824cdcd55a": {
+    "destino": "general",
+    "fichas": [
+      "contactoDoble"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "b19a40283773cc058c71db715217ca6ddc86629871a4f160004765f16018d879": {
+    "destino": "general",
+    "fichas": [
+      "contactoGeneral",
+      "plazos"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "890235caf2adfafd742ce67f510d2a0edbc5b69335086f31667bedf47558a65e": {
+    "destino": "general",
+    "fichas": [
+      "contactoGeneral"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "8b44cdd1d10d0752c86f1e046952f0b3093a0cf0b430de4cf017e90cbcfd29af": {
+    "destino": "estudiante",
+    "fichas": [
+      "practicas",
+      "contactoGeneral"
+    ],
+    "ejemplo": "ninguno"
+  },
+  "816e3f162f87064faa4c2864d6ac8d2629d2295aafe817856f609a950e94dd7a": {
+    "bloques": [
+      "A"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "59922567d4d76cac8a22c52b781de62f2361168d3582f54f297668119439d881": {
+  "destino": "estudiante",
+  "fichas": [
+   "verano"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "c1fd3f5eb9b1ba058beb18fe03bcbafd55c86b23d74a840f53f9fdf80b5e7341": {
+  "destino": "estudiante",
+  "fichas": [
+   "verano"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "6adbfecf9ef1613a052c675409850d4fdc6c7874dde5723dd8b6eccd41df0d44": {
+  "destino": "estudiante",
+  "fichas": [
+   "verano",
+   "aclararCalendario"
+  ],
+  "ejemplo": "ninguno"
+ },
+ "58f7885b21c46fcc5f5dac7675a3f30d91aeefec5eac3ad9579cd564d7e185f9": {
+  "bloques": [
+   "A"
+  ]
+ }
+}

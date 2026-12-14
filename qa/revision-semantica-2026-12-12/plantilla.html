@@ -1,0 +1,51 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisión semántica · SocialFECEM</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f3f6fa;color:#142f46;font:16px/1.5 system-ui;max-width:1050px;padding:4%}header{border-top:5px solid #097766;padding-top:20px}small{font-size:13px;letter-spacing:.05em;font-weight:600;color:#41617b}h1{font-size:clamp(1.9rem,5vw,3.3rem);line-height:1.1;letter-spacing:-.04em;margin:14px 0}p{margin:9px 0 16px;max-width:85ch;white-space:pre-line}section{padding:20px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}section div,details{background:white;border:1px solid #d9e3ec;border-radius:10px;padding:16px}strong{font-size:clamp(24px,4vw,37px);display:block;color:#006c5e}details{margin:9px 0;overflow-wrap:anywhere}summary{cursor:pointer;display:flex;gap:14px;align-items:baseline}summary span{flex:1}summary:after{content:'+'}details[open]>summary:after{content:'−'}b{color:#135b78}em{font:600 13px system-ui;color:#006c5e}em.p{color:#904100}.obs{padding:12px;border-left:4px solid #da942f;background:#fffaeb}nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}input,select{font:inherit;border:1px solid #a9bfd1;padding:10px;border-radius:7px;background:white;color:inherit;max-width:100%}input{flex:auto}a{display:block;color:#155987;margin:6px 0}h3{font-size:15px;margin:19px 0 4px}#n{display:block;margin:14px 0}article{margin-top:16px;border-top:1px solid #d9e3ec}footer{font-size:14px;color:#435a6c;margin:23px 0} @media(max-width:680px){section{grid-template-columns:1fr;gap:6px}section div{padding:10px}strong{display:inline;margin-right:10px}summary{gap:7px;flex-wrap:wrap}summary span{flex-basis:75%}select,input{width:100%}details{padding:12px}}
+</style>
+
+<style>body{max-width:1160px}section{padding-bottom:10px}.par{display:grid;grid-template-columns:1fr 1fr;gap:18px}.par div{padding:12px;background:#f6f9fc;border-radius:8px}.par div+div{background:#edf8f4}article{padding-top:14px}h2{font-size:22px}h3{margin-top:10px}summary{font-weight:550}article a{font-size:14px}label{font-weight:600}table{width:100%;border-collapse:collapse}td,th{text-align:left;border-bottom:1px solid #d1dae5;padding:8px 3px}th{font-size:14px} @media(max-width:670px){.par{grid-template-columns:1fr}body{font-size:15px}td{font-size:14px}}</style>
+<header><small>SOCIALFECEM · 12 DIC 2026 · LUNA MEDIUM</small><h1>¿Ayuda una segunda lectura?</h1>
+<p>El revisor completó una respuesta sobre pagos y pasó por alto dos omisiones. Cambió 21 respuestas finales. Solo una cambió de categoría según los criterios de las 120 conversaciones.</p></header>
+<section><div><strong>117 → 118</strong>Completas de 120</div><div><strong>+1,57 s</strong>Diferencia entre medianas</div><div><strong>+39,5 %</strong>Coste estimado de API</div></section>
+<table><thead><tr><th>Medida</th><th>Sin revisor</th><th>Con revisor</th></tr></thead>
+<tbody><tr><td>Respuestas completas</td><td>97,50 %</td><td>98,33 %</td></tr><tr><td>Parciales</td><td>3</td><td>2</td></tr><tr><td>Incorrectas o fallos técnicos</td><td>0</td><td>0</td></tr><tr><td>Respuestas con citas circulares</td><td>0</td><td>0</td></tr><tr><td>Mediana por mensaje</td><td>3,42 s</td><td>4,98 s</td></tr><tr><td>Percentil 95</td><td>5,62 s</td><td>7,93 s</td></tr><tr><td>Llamadas de API</td><td>262</td><td>390</td></tr><tr><td>Coste por la tanda</td><td>0,0921 USD</td><td>0,1285 USD</td></tr></tbody></table>
+<h2>¿Repite el acierto?</h2>
+<p>Volvimos a pasar las tres respuestas parciales por el mismo revisor cuatro veces más. De cinco intentos, resolvió la confusión entre pagos en 4, explicitó el mínimo de créditos en 1 y distinguió la bolsa de los gastos de gestión en 0. Solo el primer intento cuenta en la tabla.</p>
+<nav><input id="busca" type="search" placeholder="Buscar por código, tema o pregunta" aria-label="Buscar"><select aria-label="Filtrar conversaciones"><option value="inicial">Tres parciales de partida</option><option value="cambios">Respuestas finales modificadas</option><option value="mejor">Mejoras de nota</option><option value="pendientes">Parciales restantes</option><option value="todo">Las 120 conversaciones</option></select></nav><small id="n"></small><main></main>
+<footer><h2>Cómo se hizo la comparación</h2>
+<p>Se conservaron las preguntas, el historial, los cálculos, los documentos y las respuestas de la tanda original. La revisión usó GPT-6 Luna Medium con los mismos documentos y sin las notas ni las soluciones. Cada cambio pasó los controles habituales de formato, privacidad, cifras y citas. Se revisaron 128 de los 136 mensajes. Se preservaron las salidas directas, de privacidad y de respaldo. La puntuación se asignó por lectura del turno final según el criterio original. Los motivos escritos por el revisor son propuestas que también pueden contener errores.</p>
+<p>Los tiempos suman las dos etapas medidas por separado. Excluyen el navegador y la comprobación en vivo de URLs. El coste se estima con la tarifa estándar de OpenAI de 0,10 USD por millón de tokens de entrada, 0,01 en caché y 0,50 de salida. Se excluyen las doce repeticiones adicionales. Una diferencia de una conversación en un banco ya conocido no permite asegurar una mejora general.</p>
+<a href="https://developers.openai.com/api/docs/pricing/">Tarifas oficiales de la API</a></footer>
+<script type="application/json" id="datos"><!--DATOS--></script>
+<script>
+const {casos}=JSON.parse(document.getElementById('datos').textContent)
+const input=document.querySelector('input'),sel=document.querySelector('select'),out=document.querySelector('main')
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+function add(el,tag,txt,cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=txt;el.append(e);return e}
+function show(){
+out.replaceChildren()
+const match={inicial:c=>c.antes==='P',cambios:c=>c.turnos.at(-1).estado==='revisada',mejor:c=>c.antes!==c.despues,pendientes:c=>c.despues==='P',todo:c=>true}[sel.value]
+const r=casos.filter(c=>match(c)&&norm([c.id,c.tema,c.criterio,...c.q].join(' ')).includes(norm(input.value)))
+document.querySelector('#n').textContent=r.length+' de 120 conversaciones'
+for(const c of r){
+const d=add(out,'details','');d.open=r.length<=3
+const s=add(d,'summary','');add(s,'b',c.id);add(s,'span',c.q.at(-1));add(s,'em',c.despues==='P'?'Parcial':c.antes==='P'?'Mejora a completa':'Completa',c.despues==='P'?'p':'')
+if(c.comentario)add(d,'p',c.comentario,'obs')
+add(d,'h3','Criterio original');add(d,'p',c.criterio)
+for(const t of c.turnos){
+const a=add(d,'article','');if(c.turnos.length>1)add(a,'h3',t.pregunta)
+add(a,'small',({igual:'Conservada',revisada:'Modificada',excluida:'Sin revisión',rechazada:'Cambio descartado'})[t.estado]+' · '+(t.ms/1000).toFixed(2)+' s + '+(t.extra/1000).toFixed(2)+' s')
+const par=add(a,'div','','par')
+for(const [label,answer,links] of [['Original',t.original,t.originales],['Con revisión',t.final,t.enlaces]]){
+const col=add(par,'div','');add(col,'b',label);add(col,'p',answer)
+for(const l of links){if(!/^(https:|mailto:)/.test(l.url))continue;const e=add(col,'a',l.label);e.href=l.url;e.target='_blank';e.rel='noopener noreferrer'}}
+if(t.motivo){add(a,'h3','Motivo declarado por Luna');add(a,'p',t.motivo)}
+}
+if(c.repeticiones.length){
+ const b=add(d,'details','');add(b,'summary','Estabilidad · '+c.repeticiones.filter(t=>t.completa).length+' de 5 completas')
+ for(const t of c.repeticiones){add(b,'h3','Intento '+t.n+' · '+(t.completa?'Completa':'Parcial'));add(b,'p',t.texto)}
+}
+}}
+input.oninput=show;sel.onchange=show;show()
+</script></html>

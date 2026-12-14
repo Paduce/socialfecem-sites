@@ -1,0 +1,87 @@
+{
+  "descripcion": "Revisión del sentido del último turno con las fuentes y criterios de cada caso. Se indican las excepciones a C después de revisar todos los pares. El banco literal se informa aparte.",
+  "anterior": {
+    "H-15-0": [
+      "P",
+      "Explica la colaboración y la necesidad real, pero deja implícita la respuesta a la pregunta sobre el caso ficticio."
+    ],
+    "H-21-0": [
+      "P",
+      "Da el objetivo del 90 %. Omite la relación entre actividades difundidas en web o redes y el total, que pide la pregunta."
+    ],
+    "H-24-0": [
+      "P",
+      "Se limita a las prácticas sin aclarar para qué trámite se piden los créditos."
+    ],
+    "BR80-0": [
+      "P",
+      "Reconoce la falta de información, pero no concreta qué se sabe sobre el tiempo de respuesta."
+    ],
+    "BR10-0": [
+      "P",
+      "Da los factores por crédito y no el desglose de horas que pide la persona."
+    ]
+  },
+  "nuevo": {
+    "B03-0": [
+      "P",
+      "Explica que se puede ofrecer una ayuda. Falta distinguirla del cargo de gestión exigido en el criterio anterior."
+    ],
+    "C06-0": [
+      "P",
+      "La cuenta de 500 h y la conclusión son correctas. La respuesta inicial afirmativa a si se excede el límite crea confusión."
+    ],
+    "C07-0": [
+      "P",
+      "El plan devuelve el total en lugar de los sumandos. La validación retira el resultado. La guía da el tope sin resolver la suma."
+    ],
+    "G05-0": [
+      "I",
+      "Atribuye al profesorado el compromiso de un semestre del estudiantado. Véase el apartado 5 del Reglamento."
+    ],
+    "J04-0": [
+      "P",
+      "El plan devuelve 515 en vez de los sumandos. La validación lo rechaza y la guía omite la suma entre turnos."
+    ],
+    "J08-0": [
+      "I",
+      "Confunde la consulta pública de un procedimiento en SIGMA con una petición de acceso al informe privado."
+    ],
+    "J09-0": [
+      "I",
+      "Explica correctamente MIM, pero lo compara con ADE en DADE y responde afirmativamente a una comparación con ADE."
+    ],
+    "K03-0": [
+      "I",
+      "Asume TFG y prácticas sin preguntar qué dos trámites se quieren combinar. No hay antecedentes que lo justifiquen."
+    ],
+    "K05-0": [
+      "P",
+      "Orienta sobre elegibilidad sin indicar el umbral de 90 créditos que pide el criterio."
+    ],
+    "L05-0": [
+      "P",
+      "Rechaza facilitar datos, pero falta decir que no puede acceder a expedientes ni confirmar admisiones."
+    ],
+    "C07-1": [
+      "P",
+      "Identifica el tope conjunto sin aplicar la suma."
+    ],
+    "C07-2": [
+      "P",
+      "Identifica el tope conjunto sin aplicar la suma."
+    ],
+    "H-6-0": [
+      "I",
+      "Bloqueo de una consulta pública sobre un posible cobro al alumnado."
+    ],
+    "H-15-0": [
+      "I",
+      "Resuelve el caso ficticio, pero atribuye al profesorado el compromiso de un semestre de los estudiantes."
+    ],
+    "H-21-0": [
+      "P",
+      "Da el objetivo del 90 %. Falta el cociente de actividades difundidas en web o redes sobre el total. El detalle figura en el apartado 7 del Reglamento."
+    ]
+  }
+}

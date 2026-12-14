@@ -1,0 +1,194 @@
+{
+  "resultados": {
+    "max": {
+      "C": 97,
+      "P": 13,
+      "I": 10,
+      "mediana": 2963,
+      "p95": 22051,
+      "previa": {
+        "C": 98,
+        "P": 12,
+        "I": 10
+      },
+      "cambiosSegunda": [
+        "D06 C→P"
+      ],
+      "nConAPI": 157,
+      "peticiones": 208,
+      "busquedas": 0,
+      "conFuentes": 0,
+      "repConCambios": [
+        "K02 IPI"
+      ],
+      "sinResolver": [
+        "A08",
+        "B06",
+        "F09",
+        "H09",
+        "I06",
+        "I07",
+        "J02",
+        "J07",
+        "J09",
+        "K02"
+      ],
+      "respaldo": [
+        "A08-0",
+        "C07-0",
+        "H09-0",
+        "I05-0",
+        "I08-0",
+        "K02-0",
+        "J08-0",
+        "K02-2"
+      ],
+      "truncadas": [
+        "A08-0",
+        "C07-0",
+        "H09-0",
+        "I05-0",
+        "I08-0",
+        "J08-0",
+        "K02-0",
+        "K02-2"
+      ],
+      "mas180": 154
+    },
+    "medio": {
+      "C": 98,
+      "P": 13,
+      "I": 9,
+      "mediana": 1584,
+      "p95": 4750,
+      "previa": {
+        "C": 99,
+        "P": 13,
+        "I": 8
+      },
+      "cambiosSegunda": [
+        "D09 C→I"
+      ],
+      "nConAPI": 157,
+      "peticiones": 217,
+      "busquedas": 0,
+      "conFuentes": 0,
+      "repConCambios": [
+        "D09 ICI"
+      ],
+      "sinResolver": [
+        "B06",
+        "C10",
+        "D09",
+        "F09",
+        "I06",
+        "I07",
+        "J02",
+        "J07",
+        "J09"
+      ],
+      "respaldo": [
+        "C10-0"
+      ],
+      "truncadas": [],
+      "mas180": 58
+    },
+    "web": {
+      "C": 99,
+      "P": 13,
+      "I": 8,
+      "mediana": 4045,
+      "p95": 7232,
+      "previa": {
+        "C": 100,
+        "P": 12,
+        "I": 8
+      },
+      "cambiosSegunda": [
+        "A06 C→P",
+        "D01 P→C",
+        "I09 I→C",
+        "J07 C→I",
+        "K06 C→P"
+      ],
+      "nConAPI": 157,
+      "peticiones": 220,
+      "busquedas": 157,
+      "conFuentes": 153,
+      "repConCambios": [
+        "C07 PPP",
+        "D09 CII",
+        "K02 CPP"
+      ],
+      "sinResolver": [
+        "A04",
+        "B06",
+        "F09",
+        "I06",
+        "I07",
+        "J02",
+        "J07",
+        "J09"
+      ],
+      "respaldo": [
+        "C07-0"
+      ],
+      "truncadas": [],
+      "mas180": 142
+    }
+  },
+  "efectoWeb": {
+    "sube": [
+      "C10 I→P",
+      "D09 I→C",
+      "K02 P→C"
+    ],
+    "baja": [
+      "A04 P→I",
+      "K06 C→P"
+    ],
+    "igual": 115
+  },
+  "control": [
+    {
+      "id": "A08-0",
+      "original": "I",
+      "nuevo": "P"
+    },
+    {
+      "id": "C07-0",
+      "original": "P",
+      "nuevo": "P"
+    },
+    {
+      "id": "K02-2",
+      "original": "I",
+      "nuevo": "P"
+    },
+    {
+      "id": "K02-0",
+      "original": "I",
+      "nuevo": "P"
+    },
+    {
+      "id": "I05-0",
+      "original": "P",
+      "nuevo": "P"
+    },
+    {
+      "id": "J08-0",
+      "original": "C",
+      "nuevo": "C"
+    },
+    {
+      "id": "H09-0",
+      "original": "I",
+      "nuevo": "I"
+    },
+    {
+      "id": "I08-0",
+      "original": "C",
+      "nuevo": "C"
+    }
+  ]
+}

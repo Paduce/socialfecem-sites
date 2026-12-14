@@ -1,0 +1,37 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SocialFECEM · Prueba de 120 conversaciones</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f3f6fa;color:#142f46;font:16px/1.5 system-ui;max-width:1050px;padding:4%}header{border-top:5px solid #097766;padding-top:20px}small{font-size:13px;letter-spacing:.05em;font-weight:600;color:#41617b}h1{font-size:clamp(1.9rem,5vw,3.3rem);line-height:1.1;letter-spacing:-.04em;margin:14px 0}p{margin:9px 0 16px;max-width:85ch;white-space:pre-line}section{padding:20px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}section div,details{background:white;border:1px solid #d9e3ec;border-radius:10px;padding:16px}strong{font-size:clamp(24px,4vw,37px);display:block;color:#006c5e}details{margin:9px 0;overflow-wrap:anywhere}summary{cursor:pointer;display:flex;gap:14px;align-items:baseline}summary span{flex:1}summary:after{content:'+'}details[open]>summary:after{content:'−'}b{color:#135b78}em{font:600 13px system-ui;color:#006c5e}em.p{color:#904100}.obs{padding:12px;border-left:4px solid #da942f;background:#fffaeb}nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}input,select{font:inherit;border:1px solid #a9bfd1;padding:10px;border-radius:7px;background:white;color:inherit;max-width:100%}input{flex:auto}a{display:block;color:#155987;margin:6px 0}h3{font-size:15px;margin:19px 0 4px}#n{display:block;margin:14px 0}article{margin-top:16px;border-top:1px solid #d9e3ec}footer{font-size:14px;color:#435a6c;margin:23px 0} @media(max-width:680px){section{grid-template-columns:1fr;gap:6px}section div{padding:10px}strong{display:inline;margin-right:10px}summary{gap:7px;flex-wrap:wrap}summary span{flex-basis:75%}select,input{width:100%}details{padding:12px}}
+</style>
+<header><small>SOCIALFECEM · 12 DIC 2026 · LUNA MEDIUM</small><h1>120 conversaciones de estrés</h1>
+<p>Se mantienen las 117 respuestas completas del control anterior en el total. J09 y L05 mejoran, B03 y K02 pasan a parciales y K05 sigue parcial.</p></header>
+<section><div><strong>97,5 %</strong>117 completas de 120</div><div><strong>3 parciales</strong>0 incorrectas · 0 fallos técnicos</div><div><strong>47 → 0</strong>Respuestas con citas circulares</div></section>
+<p>De las 115 respuestas finales generadas por Luna, 112 fueron completas. Hubo cuatro respuestas directas y una de respaldo en H06, donde el control de cifras descartó la redacción y se mostró la guía local.</p>
+<p>112 respuestas finales incluyeron un enlace externo. Las otras ocho son aclaraciones o negativas. K09 da la dirección en texto porque la pregunta la pide. Contar los enlaces no confirma que respalden cada frase.</p>
+<nav><input id="busca" aria-label="Buscar" placeholder="Buscar por tema, pregunta o código"><select id="filtro" aria-label="Filtrar casos"><option value="P">Parciales</option><option value="dif">Cambios de nota</option><option value="todo">Todos los casos</option><option value="web">Contraste público</option><option value="guia">Directas y respaldo</option><option value="sin">Sin enlace externo</option></select></nav><small id="n" aria-live="polite"></small><main></main>
+<footer><b>Método</b><p>Se repitieron los 136 mensajes originales con historial independiente, sin reutilizar respuestas, en el motor local de la versión publicada. Se usó la API real con razonamiento medio, sin búsqueda web ni comprobación de disponibilidad en directo, como en el control previo. Se calificó la respuesta final según el criterio original de cada conversación. Las parciales no suman. Es una prueba de regresión sobre casos conocidos.</p><p>La mediana fue de 3,42 s por mensaje y el percentil 95 de 5,62 s. Las cinco repeticiones adicionales en la web pública con comprobación de fuentes se muestran por separado y no alteran las notas.</p></footer>
+<script type="application/json" id="data"><!--DATOS--></script>
+<script>
+const {casos}=JSON.parse(document.getElementById('data').textContent)
+const input=document.querySelector('input'),sel=document.querySelector('select'),out=document.querySelector('main')
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+function add(el,tag,txt,cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=txt;el.append(e);return e}
+function show(){
+out.replaceChildren()
+const match={P:x=>x.actual==='P',dif:x=>x.actual!==x.antes,todo:x=>true,web:x=>x.publica,guia:x=>x.ruta!=='modelo',sin:x=>!x.externa}[sel.value]
+const r=casos.filter(x=>match(x)&&norm([x.id,x.tema,...x.q,x.criterio,x.vueltas.at(-1).a].join(' ')).includes(norm(input.value)))
+document.querySelector('#n').textContent=r.length+' de 120 conversaciones'
+for(const x of r){
+const d=add(out,'details','');d.open=r.length<=3
+const s=add(d,'summary','');add(s,'b',x.id);add(s,'span',x.q.at(-1));add(s,'em',x.actual==='P'?'Parcial':'Completa',x.actual==='P'?'p':'')
+if(x.nota)add(d,'p',x.nota,'obs')
+add(d,'h3','Criterio original');add(d,'p',x.criterio)
+for(const t of x.vueltas){
+const a=add(d,'article','');add(a,'h3',t.q);add(a,'small',({modelo:'Luna',directa:'Directa',respaldo:'Guía de respaldo'})[t.ruta]+' · '+(t.ms/1000).toFixed(2)+' s');add(a,'p',t.a)
+for(const l of t.links){if(!/^(https:|mailto:)/.test(l.url))continue;const e=add(a,'a',l.label);e.href=l.url;e.target='_blank';e.rel='noopener noreferrer'}
+}
+const b=add(d,'details','');add(b,'summary','Control anterior · '+(x.antes==='P'?'Parcial':'Completa'));if(x.razon)add(b,'p',x.razon,'obs');add(b,'p',x.previa)
+if(x.publica){const w=add(d,'details','');add(w,'summary','Repetición pública independiente');add(w,'p',x.publica);if(x.aviso)add(w,'p',x.aviso,'obs')}
+}}
+input.oninput=show;sel.onchange=show;show()
+</script></html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparación de Luna · SocialFECEM</title>
+<style>
+*{box-sizing:border-box}html{font:16px/1.55 system-ui,sans-serif;background:#f6f7f9;color:#1b3249}body{margin:0}main{max-width:1320px;padding:34px 4vw;margin:auto}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(27px,4vw,46px);line-height:1.1;letter-spacing:-.045em}h2{font-size:22px;letter-spacing:-.025em;margin-top:26px}header p{max-width:890px}.kicker{letter-spacing:.1em;font-weight:700;font-size:12px;text-transform:uppercase;color:#136459}.muted,small{color:#51677a}a{color:#015b91;text-decoration-thickness:1px;text-underline-offset:3px}small{display:block;font-size:13px}.box,details{border:1px solid #d8e0e6;border-radius:10px;background:white;margin:12px 0;overflow:hidden}.scroll{overflow:auto}.bar{display:flex;gap:9px;flex-wrap:wrap;align-items:center}select,input{border:1px solid #aabac9;border-radius:7px;padding:10px;background:white;color:inherit;font:inherit;max-width:100%}input{flex:1 1 250px;min-width:120px}table{width:100%;border-spacing:0;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}td,th{padding:11px 14px;border-bottom:1px solid #e1e8ed}th{font-size:13px;color:#51677a;background:#edf1f4}th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}summary{cursor:pointer;padding:15px;font-weight:590}summary:hover{background:#f0f4f8}.score{display:inline-block;min-width:24px;text-align:center;margin-right:4px;border-radius:5px;font-size:14px;padding:2px 5px}.C{color:#035c4c;background:#daf3e9}.P{color:#7c4705;background:#ffedc9}.I,.T{color:#942d24;background:#ffe0dd}.id{display:inline-block;min-width:62px;color:#51677a;font-size:14px}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#d8e0e6}.col{background:white;padding:18px;overflow-wrap:anywhere}.col p{white-space:pre-line;font-size:15px}.head,.notes{padding:2px 18px 14px;overflow-wrap:anywhere}h3{margin:0 0 5px;font-size:17px}.obs{background:#fff5df;padding:10px;color:#764b09}.col a{display:block;font-size:13px;margin:7px 0}.tag{color:#056555;font-weight:700}.notes p{max-width:970px}#count{margin:10px 0}.summary{font-size:14px}button{font:inherit;cursor:pointer}.col details{border:0;background:#f4f7fb;font-size:14px}.col details div{padding:0 12px 12px}.divider{margin-top:26px;border-top:1px solid #d8e0e6;padding-top:15px}@media(max-width:900px){.cols{grid-template-columns:1fr}summary{font-size:14px}.bar select,input{width:100%}main{padding:24px 14px}th,td{padding:10px;font-size:13px}}
+@media(max-width:680px){
+#overview table,#metrics table{white-space:normal}
+#overview thead,#metrics thead{display:none}
+#overview tr,#metrics tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:10px 12px;border-bottom:1px solid #d8e0e6;gap:7px}
+#overview td,#metrics td{padding:0;border:0;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+#overview td:first-child,#metrics td:first-child{font-weight:650;grid-column:1/-1}
+#overview td:not(:first-child):before,#metrics td:not(:first-child):before{content:attr(data-th);font-size:11px;color:#51677a}
+#overview td:not(:first-child){display:block;font-size:11px}
+#overview td b{display:block;font-size:15px}
+#overview td:nth-child(3):before{content:"Inicial"}
+#overview td:nth-child(4):before{content:"Ajustada"}
+}
+</style>
+<main>
+<header><p class="kicker">SocialFECEM &nbsp; / &nbsp; 12 de diciembre de 2026</p>
+<h1>¿Qué cambia cuando Luna redacta?</h1>
+<p>El mismo GPT-6 Luna en nivel medio, sin búsqueda web. El selector elegía respuestas preparadas. La nueva versión identifica las dudas, recupera información revisada y redacta con referencias verificadas por el servidor.</p>
+</header>
+<div class="box scroll" id="overview"></div>
+<p class="muted summary">Porcentaje de respuestas completas en el último turno. Las parciales valen cero. La versión inicial se cerró antes de abrir la reserva nueva. Los ajustes se hicieron después de leer los resultados, así que la última columna mide regresión.</p>
+<details><summary>Cómo interpretar los resultados y sus límites</summary><div class="notes">
+<p>Las 30 reformulaciones proceden de un sorteo reproducible de la reserva anterior. Luna recibió solo las preguntas para cambiar el lenguaje. Las frases son nuevas, los temas y criterios son conocidos. La pregunta BR31 cambió ligeramente de matiz y se conservó. El modelo que responde también parafraseó las preguntas.</p>
+<p>Las otras 24 preguntas de reserva y las 120 de estrés ya se habían examinado. Para estas 120 se conserva la ejecución histórica de Luna Medium. Para las demás se ejecutaron ambos sistemas. Las 24 repeticiones comprueban la estabilidad de 12 casos y se presentan aparte.</p>
+<p>La revisión por contenido contrasta respuestas con los criterios de cada caso, las síntesis documentales y las fuentes correspondientes. Se admite una aclaración justificada. Un error material invalida la respuesta aunque también contenga aciertos. Los enlaces cuentan cuando se pide un destino. Es una evaluación del asistente, sin revisor humano independiente. El control literal adicional busca los términos y enlaces históricos, por lo que penaliza sinónimos y también puede aceptar errores.</p>
+<p>La nueva versión añade una excepción para <a href="https://universa.unizar.es/entidades-colaboradoras/como-solicitar-una-estudiante-en-practicas">correcciones de anexos</a> y corrige la detección de quien habla en nombre de una entidad. La versión ajustada precisa el ámbito del compromiso del alumnado y la medición de difusión en el <a href="https://socialfecem.unizar.es/reglamento/">Reglamento</a>, separa solicitudes privadas de dudas de procedimiento y selecciona sumandos en vez de proponer el total. La diferencia mezcla estos cambios de contenido y programación.</p>
+<p>Las tres mediciones usan conversaciones simuladas y el motor del servidor. El tiempo es por último turno y excluye navegador, túnel y sondeo en directo de fuentes. Se comprueba el origen de los enlaces y algunas cifras, sin una garantía automática de veracidad de cada frase. Ninguna de estas muestras predice la precisión en tráfico real.</p>
+</div></details>
+<details><summary>Comprobación posterior de la versión local</summary><div class="notes">
+<p>El último ajuste separa la formación previa de INAEM y Enlazar y aclara los límites de acceso a expedientes. La comprobación repitió las dos reservas completas y los casos de la medición anterior relacionados con esos cambios. Se conservan los resultados de la tabla inicial sin reemplazarlos. El detalle de cada caso incluye la respuesta posterior cuando se probó.</p>
+<div class="scroll" id="latest"></div><p>En H-20 se corrigió la atribución del curso previo. La <a href="https://universa.unizar.es/titulados/practicas-del-plan-de-formacion-para-el-empleo-del-inaem">ficha de UNIVERSA sobre el plan del INAEM</a> exige formación del propio plan. En H06 respondió la guía local. En H08 faltó una precisión sobre el apoyo documental de UNIVERSA.</p></div></details>
+<h2>Comparación por muestra</h2>
+<div class="bar"><select id="group" aria-label="Muestra"></select></div>
+<div class="box scroll" id="metrics"></div>
+<p class="muted summary" id="changes"></p>
+<details><summary>Uso del modelo, respaldo y controles automáticos</summary><div id="transport" class="scroll"></div><div id="lit" class="notes"></div></details>
+<h2>Respuestas por conversación</h2>
+<div class="bar"><select id="filter" aria-label="Resultado"><option value="all">Todos los casos</option><option value="up">Mejoran en la primera comparación</option><option value="down">Retroceden en la primera comparación</option><option value="miss">Incompletas tras los ajustes</option><option value="fixed">Corregidas tras los ajustes</option><option value="backup">Con respaldo local</option></select><input id="q" type="search" placeholder="Buscar por caso, pregunta o respuesta" aria-label="Buscar"></div>
+<small id="count"></small><div id="cases"></div>
+</main>
+<script>
+const {grupos,nombres,filas,resultados,estabilidad,comprobacion}=/*DATOS*/
+const $=id=>document.getElementById(id)
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+const vs=Object.keys(nombres), label={C:'Completa',P:'Parcial',I:'Incorrecta',T:'Fallo técnico'}
+const dec=n=>n.toLocaleString('es-ES',{maximumFractionDigits:2})
+const pct=r=>dec(r.pct)+' %'
+const tiempo=n=>dec(n/1000)+' s'
+const table=(headers,rows)=>'<table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((x,i)=>'<td data-th=\u0022'+headers[i]+'\u0022>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+const chip=g=>'<span class="score '+g+'" title="'+label[g]+'">'+g+'</span>'
+const fuente=l=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(new URL(l.url,'https://socialfecem.unizar.es/').href)+'">'+esc(l.label)+' ↗</a>'
+const info=(v,r)=>{
+ const a=r[v]
+ const obs=a.observacion?'<p class="'+(a.grado==='C'?'muted':'obs')+'">'+esc(a.observacion)+'</p>':''
+ const anteriores=a.respuestas.slice(0,-1).map((t,j)=>'<p><b>'+esc(r.q[j])+'</b></p><p>'+esc(t)+'</p>').join('')
+ const detalles=(anteriores?anteriores:'')+(a.docs?.length?'<p>Referencias utilizadas<br>'+esc(a.docs.join(' · '))+'</p>':'')+(a.recuperados?.length?'<p>Material recuperado<br>'+esc(a.recuperados.join(' · '))+'</p>':'')+(a.falta?.length?'<p>Control literal pendiente<br>'+esc(a.falta.join(', '))+'</p>':'')
+ return '<div class="col"><h3>'+chip(a.grado)+(nombres[v]||'Versión local posterior')+'</h3><small>'+label[a.grado]+' · '+tiempo(a.ms)+' · '+esc(a.ruta)+(a.revision?' · revisión de '+esc(a.revision):'')+'</small><br><p>'+esc(a.respuestas.at(-1))+'</p>'+obs+a.enlaces.map(fuente).join('')+(detalles?'<details><summary>Ver detalle</summary><div>'+detalles+'</div></details>':'')+'</div>'
+}
+for(const [k,g] of Object.entries(grupos))$('group').add(new Option(g,k))
+$('overview').innerHTML=table(['Muestra',...Object.values(nombres)],Object.entries(grupos).filter(([k])=>k!=='repeticiones').map(([k,g])=>[g,...vs.map(v=>{const s=resultados[k][v];return '<b>'+s.completas+'/'+s.n+'</b> · '+pct(s)})]))
+$('latest').innerHTML=table(['Muestra de origen','Completas','Parciales','Incorrectas','Respaldo','Control literal'],Object.keys(grupos).map(g=>{const s=comprobacion[g];return [g==='estres'?'Estrés, selección':g==='repeticiones'?'Repeticiones, selección':grupos[g],s.completas+'/'+s.n,s.parciales,s.incorrectas,s.respaldo,s.controlLiteral===undefined?'—':s.controlLiteral+'/'+s.n]}))
+function draw(){
+ const group=$('group').value, m=resultados[group], f=$('filter').value, term=norm($('q').value)
+ $('metrics').innerHTML=table(['Versión','Completas','Parciales','Incorrectas','Mediana','P95'],vs.map(v=>{const a=m[v];return [nombres[v],'<b class="tag">'+a.completas+'/'+a.n+'</b>',a.parciales,a.incorrectas,tiempo(a.medianaMs),tiempo(a.p95Ms)]}))
+ $('changes').textContent=group==='repeticiones'?vs.map(v=>nombres[v]+' con tres respuestas completas en '+estabilidad[v].siempreCompletas+' de 12 casos.').join(' '):'Del selector a la redacción inicial, '+m.nuevo.suben.length+' casos pasan a completos y '+m.nuevo.bajan.length+' dejan de serlo. La mediana y el percentil 95 corresponden al último turno.'
+ $('transport').innerHTML=table(['Versión','Completas con Luna','Directas','Respaldo','Llamadas','Tokens de entrada','Tokens de salida','Control literal'],vs.map(v=>{const a=m[v];return [nombres[v],a.completasModelo+'/'+a.respuestasModelo,a.directas,a.respaldo,a.llamadasFinales,a.entrada,a.salida,a.controlLiteral===undefined?'—':a.controlLiteral+'/'+a.n]}))
+ $('lit').textContent='Las llamadas son el total de los últimos turnos. Los tokens son medias por turno final, incluida la caché. El respaldo usa la guía local cuando falla el modelo o una validación. Las directas se resuelven sin llamar al modelo.'
+ const visibles=filas.filter(r=>r.grupo===group&&(!term||norm(JSON.stringify(r)).includes(term))&&({all:true,up:r.anterior.grado!=='C'&&r.nuevo.grado==='C',down:r.anterior.grado==='C'&&r.nuevo.grado!=='C',miss:r.control.grado!=='C',fixed:r.nuevo.grado!=='C'&&r.control.grado==='C',backup:vs.some(v=>r[v].ruta==='respaldo')})[f])
+ $('count').textContent=visibles.length+' conversaciones · C completa · P parcial · I incorrecta'
+ $('cases').innerHTML=visibles.map(r=>'<details><summary><span class="id">'+esc(r.id)+(r.rep?' / '+r.rep:'')+'</span>'+vs.map(v=>chip(r[v].grado)).join('')+' '+esc(r.q.at(-1))+'</summary><div class="head"><p>'+r.q.map(esc).join(' → ')+'</p><small>'+esc(r.criterio)+'</small>'+(r.conceptos?'<small>Control literal · '+esc(r.conceptos.join(' · '))+'</small>':'')+(r.fuentes.some(Boolean)?'<small>Referencias del criterio · '+esc(r.fuentes.join(' · '))+'</small>':'')+(r.original?'<small>Redacción de origen · '+esc(r.original.join(' → '))+'</small>':'')+'</div><div class="cols">'+vs.map(v=>info(v,r)).join('')+'</div>'+(r.comprobacion?'<details><summary>Ver comprobación posterior</summary>'+info('comprobacion',r)+'</details>':'')+'</details>').join('')
+}
+$('group').onchange=()=>{$('filter').value='all';$('q').value='';draw()}
+$('q').oninput=$('filter').onchange=draw
+draw()
+</script>
+</html>

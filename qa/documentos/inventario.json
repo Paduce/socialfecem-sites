@@ -1,0 +1,427 @@
+[
+  {
+    "id": 1,
+    "titulo": "Reglamento de SocialFECEM",
+    "uso": "norma",
+    "alcance": "Versión 1.0 de 26/09/2022, apartados 1–7. Objetivos, ODS, servicios, comités, participantes e indicadores CC1–CC6.",
+    "limite": "Estándares sin datos observados. El alcance de 2022 no determina la elegibilidad en programas actuales.",
+    "fichas": [
+      "reglamento",
+      "objetivosReglamento",
+      "redSocial",
+      "gobierno",
+      "comites",
+      "responsabilidades",
+      "participante",
+      "indicadores",
+      "reuniones",
+      "bajaMiembro"
+    ],
+    "formato": "pdf",
+    "unidades": 7,
+    "sha256": "ca5d45ce542a9087b0595252888683598433b197a3deed8f99d4d79a05691819"
+  },
+  {
+    "id": 2,
+    "titulo": "Síntesis de la metodología ApS",
+    "uso": "metodología",
+    "alcance": "Páginas 1–9, principios, aprendizajes, diseño con socios, fases, productos y reflexión. Se revisaron también diagramas y bibliografía.",
+    "limite": "Formatos sugeridos. La bibliografía y sus autorías no se usan como afirmaciones sobre el proyecto.",
+    "fichas": [
+      "principiosAps",
+      "prepararAps",
+      "planificarAps",
+      "realizarAps",
+      "productosAps",
+      "fases",
+      "multifocal",
+      "reflexion"
+    ],
+    "formato": "pdf",
+    "unidades": 10,
+    "sha256": "8fd54081b14b4f4cf8e2ea38f4bb72209ca54d2560e1fd4ac9ceb6e286fe2262"
+  },
+  {
+    "id": 3,
+    "titulo": "Carta a nuevas entidades",
+    "uso": "orientación",
+    "alcance": "Párrafos 3–9. Propósito, escuela ambulante de economía básica, destinatarios y fórmulas de colaboración.",
+    "limite": "Propuesta sin ejecución acreditada. Se excluyen firma, enlace antiguo y datos de contacto no autorizados.",
+    "fichas": [
+      "escuelaEconomia",
+      "ejemplosEntidad"
+    ],
+    "formato": "docx",
+    "unidades": 12,
+    "sha256": "1cf33af646a5bcbf8ee1056ce077496e351958157880ed27eaeeb49a9d4a191b"
+  },
+  {
+    "id": 4,
+    "titulo": "Acceso de la entidad al cuestionario",
+    "uso": "enlace",
+    "alcance": "Enlace al portal de empleabilidad y momento de evaluación de las prácticas. Se coteja con el manual y el acceso de empresas de UNIVERSA.",
+    "limite": "Sin copiar accesos, credenciales o enlaces de sesión.",
+    "fichas": [
+      "encuestaEntidad",
+      "cuestionarioEntidad",
+      "altaPortal"
+    ],
+    "formato": "docx",
+    "unidades": 1,
+    "sha256": "26b6e7fe0b370e1c86abb6f14fbdbdf2d03902e2965e66a0c9ebcf8655350a1f"
+  },
+  {
+    "id": 5,
+    "titulo": "Latido Verde",
+    "uso": "experiencia",
+    "alcance": "Ficha y apartados de servicio, competencias, método, encuestas y resultados. El diseño y trabajo de campo se detallan en los párrafos 29–46.",
+    "limite": "Se conserva la discrepancia entre 2017 y 2018/19. No se identifican participantes ni se publican códigos postales o encuestas individuales.",
+    "fichas": [
+      "latido",
+      "metodoLatido",
+      "aprendizajeLatido"
+    ],
+    "formato": "docx",
+    "unidades": 49,
+    "sha256": "9bce8bd37922e822751b01a907e7f80129798bc01af82a57877c9c2699966e0f"
+  },
+  {
+    "id": 6,
+    "titulo": "Universitarios con la Infancia",
+    "uso": "experiencia",
+    "alcance": "Ficha de campaña, materiales, metodología, evaluación y anexo gráfico de voluntariado.",
+    "limite": "Se conserva TFM frente a TFG. Sin identidades, inscripciones antiguas reutilizables, QR ni contactos. No se da por ejecutada la propuesta posterior de vídeos.",
+    "fichas": [
+      "infancia",
+      "campanaInfancia",
+      "folletoInfancia"
+    ],
+    "formato": "docx",
+    "unidades": 22,
+    "sha256": "e6aaa96da3ad95f0f91ddb1c559e5780079ea7317f4ca1d7ff2ab0162d5953f8"
+  },
+  {
+    "id": 7,
+    "titulo": "Fundación DFA y cuidados",
+    "uso": "experiencia",
+    "alcance": "Cuatro TFG de 2019 a 2021. Temas, calendario, encuesta común y utilidad de los informes para la entidad.",
+    "limite": "Solo objetivos e información agregada. Sin microdatos, identidades, circunstancias familiares ni importes atribuidos a personas.",
+    "fichas": [
+      "dfa",
+      "metodoDfa"
+    ],
+    "formato": "docx",
+    "unidades": 28,
+    "sha256": "5adf7557b8cecf535c56bc155cd5ddd2a325a03baae967f7f20658762d49bd13"
+  },
+  {
+    "id": 8,
+    "titulo": "Orientación a entidades sobre prácticas",
+    "uso": "orientación",
+    "alcance": "Modalidades, convenio, portal y validación, párrafos 1–18. Título, tareas, datos y lista de comprobación, párrafos 19–47.",
+    "limite": "Se contrastan vigencia, Seguridad Social y tasas con los modelos y trámites oficiales. No se generaliza una vigencia de cinco años ni un pagador único.",
+    "fichas": [
+      "modalidadesEntidad",
+      "vigencia",
+      "cotizar",
+      "gastos",
+      "definirOferta",
+      "ejemplosOferta",
+      "revisionOferta",
+      "seleccion",
+      "cerrarSeleccion"
+    ],
+    "formato": "docx",
+    "unidades": 47,
+    "sha256": "d1ccff89cc2b3bc8f53dc169d9fb7fa08cd628c38a25f7f238bf8ad9940b1046"
+  },
+  {
+    "id": 9,
+    "titulo": "Orientación al alumnado",
+    "uso": "orientación",
+    "alcance": "Apartados 1–5. Modalidades, créditos, trámites, tutorización, TFG y prácticas, titulados, lista de comprobación y preguntas frecuentes.",
+    "limite": "Documento de trabajo. Prevalecen plan y curso de matrícula, calendario y convocatoria oficial. Sin reconocimiento ni certificado automático.",
+    "fichas": [
+      "modalidades",
+      "acceso",
+      "extra",
+      "controlEstudiante",
+      "tfg",
+      "convenioTfg",
+      "estancia",
+      "combinacion",
+      "titulados",
+      "suplemento",
+      "certificado",
+      "duracionOrientativa",
+      "trayectoria",
+      "titulacionesGuia"
+    ],
+    "formato": "docx",
+    "unidades": 119,
+    "sha256": "9df3ae050b40f8f7d17b926f9671f6e2c80a8a050b2bbdf09e705aaab7fbc212"
+  },
+  {
+    "id": 10,
+    "titulo": "Orientación al profesorado",
+    "uso": "orientación",
+    "alcance": "Apartados 1–7. Participar como miembro, colaborar puntualmente, coordinación, trabajo en aula y apoyo al profesorado.",
+    "limite": "La colaboración puntual no presupone pertenencia ni asignación. Sin listas de docentes.",
+    "fichas": [
+      "profesorRed",
+      "adhesion",
+      "colaboradorPuntual",
+      "colaboracionDocente",
+      "aulaDocente"
+    ],
+    "formato": "docx",
+    "unidades": 58,
+    "sha256": "5036a704a1ee98a2850790130be16e4a472f219dd10a2356172382c2c0db72d9"
+  },
+  {
+    "id": 11,
+    "titulo": "Profesorado y modalidades del proyecto",
+    "uso": "orientación",
+    "alcance": "Apartados 2–8, entidades, red, selección previa, dirección de líneas de TFG, convenios, tutoría de prácticas y aula.",
+    "limite": "Se separa la referencia interna de cuatro meses de los tramos oficiales de UNIVERSA y del convenio de prácticas.",
+    "fichas": [
+      "profesorRed",
+      "profesorLinea",
+      "profesorPracticas",
+      "estanciaComparada",
+      "contactoPrevio",
+      "ofertarLinea",
+      "aulaDocente"
+    ],
+    "formato": "docx",
+    "unidades": 97,
+    "sha256": "a5c6c0da3a8b596c2d006483745db8137a349d3e59706a642dc495f1c6c2f6eb"
+  },
+  {
+    "id": 12,
+    "titulo": "Consulta de documentos en TFEPE",
+    "uso": "manual",
+    "alcance": "Páginas 1–3. SIGMA y TFEPE, selección de curso, memoria, cuestionario de la entidad y nota global.",
+    "limite": "Sin capturas, identificadores, personas, fichas académicas o notas de ejemplo. Se distingue la calificación definitiva en CDS.",
+    "fichas": [
+      "documentacionTutor",
+      "calificaciones"
+    ],
+    "formato": "pdf",
+    "unidades": 3,
+    "sha256": "566c7b9413d3f100a6b5fad0c82addc9d91032079147f82ce4e2a73b0eed9816"
+  },
+  {
+    "id": 13,
+    "titulo": "Ideas de TFG",
+    "uso": "orientación",
+    "alcance": "Condiciones de vinculación, amplitud disciplinar y líneas de trabajo A–G.",
+    "limite": "Áreas orientativas. No son defensas ni oferta actual.",
+    "fichas": [
+      "tfg",
+      "adaptar",
+      "ideasLineas",
+      "disciplinas",
+      "animal",
+      "fondos"
+    ],
+    "formato": "docx",
+    "unidades": 78,
+    "sha256": "2705dc076ae591f33e48e2ae63e0ad0e52e28185980352a839267670aeaf1ece"
+  },
+  {
+    "id": 14,
+    "titulo": "Posibles actividades por área y tiempos para entidades",
+    "uso": "orientación",
+    "alcance": "Párrafos 7–40, análisis económico, contabilidad, marketing, organización, Derecho y calendario orientativo.",
+    "limite": "El epígrafe vacío de Economía Aplicada no prueba la ausencia de actividad. No se atribuye ejecución ni vigencia de plazos.",
+    "fichas": [
+      "actividadesAnalisis",
+      "actividadesOrganizacion",
+      "actividadesDerecho",
+      "tiemposEntidad",
+      "ejemplosEntidad"
+    ],
+    "formato": "docx",
+    "unidades": 40,
+    "sha256": "1106c839734b59db25d6b96fc9946a587d7bda40c5934fa7010e0dac96d86ce1"
+  },
+  {
+    "id": 15,
+    "titulo": "Manual del cuestionario de la entidad",
+    "uso": "manual",
+    "alcance": "Tres páginas del extracto con numeración impresa 2, 6 y 7. Acceso de empresa, perfil, curso, acciones, envío y edición.",
+    "limite": "Sin capturas, cuentas o datos de estudiantes. Distinto de la evaluación del alumnado y del profesorado.",
+    "fichas": [
+      "encuestaEntidad",
+      "cuestionarioEntidad",
+      "altaPortal"
+    ],
+    "formato": "pdf",
+    "unidades": 3,
+    "sha256": "fdfab19355ba772f0490055e2ff8c912e5f16d9251de736a67f051aaa68def23"
+  },
+  {
+    "id": 16,
+    "titulo": "Correcciones del proyecto de febrero de 2026",
+    "uso": "criterio",
+    "alcance": "Apartados 1–11. Finalidad social, identificación formal del TFG, derivación, ejemplos, cupos y cautela con alumnado de segundo curso.",
+    "limite": "Prevalece sobre los ejemplos antiguos. Las instrucciones de estilo y uso nunca se devuelven como documentación.",
+    "fichas": [
+      "finalidad",
+      "tfg",
+      "autocandidatura",
+      "convenio",
+      "plazasTFG",
+      "acceso",
+      "disponibleTFG"
+    ],
+    "formato": "docx",
+    "unidades": 75,
+    "sha256": "526054c7031c4f6b79731c996606edb9bab4e79519b68056be7208b562729195"
+  },
+  {
+    "id": 17,
+    "titulo": "Relación de dudas frecuentes",
+    "uso": "pruebas",
+    "alcance": "Revisión de intenciones y posibles formulaciones. Se usa para detectar temas sin cubrir.",
+    "limite": "Una pregunta no acredita su premisa. No se indexa ni se usa para responder.",
+    "fichas": [],
+    "formato": "docx",
+    "unidades": 28,
+    "sha256": "e50492552c71412345d3db3a173bd96fb76e7b609296a354fd1c76b34afbbd2e"
+  },
+  {
+    "id": 18,
+    "titulo": "Pruebas y conversaciones de ejemplo",
+    "uso": "pruebas",
+    "alcance": "Contraste de errores de respuestas previas, ejemplos hipotéticos, confusiones y datos personales.",
+    "limite": "No se exportan conversaciones, circunstancias personales, enlaces o respuestas simuladas. No son hechos.",
+    "fichas": [],
+    "formato": "docx",
+    "unidades": 116,
+    "sha256": "645c2c0c45f9977b4f702efce6e9350bdfc944d91a8fab200cb9e579e45ad955"
+  },
+  {
+    "id": 19,
+    "titulo": "Instrucciones anteriores para el asistente",
+    "uso": "instrucciones",
+    "alcance": "Contraste de preferencias, límites y jerarquía de fuentes con las instrucciones posteriores del proyecto.",
+    "limite": "Se conserva la política actual. No se expone el texto ni se indexa como fuente de hechos.",
+    "fichas": [],
+    "formato": "docx",
+    "unidades": 84,
+    "sha256": "4f3a4351229be55258e79917238fc9c713edd8c4f7c98f0b0d079a844ae0f5c2"
+  },
+  {
+    "id": 20,
+    "titulo": "Registro de entidades y colaboraciones",
+    "uso": "registro",
+    "alcance": "Filas 2–32. Se separan objetivos, acciones, modalidad, prácticas, magnitudes y resultados observados. La trazabilidad de cada fila se comprueba por separado.",
+    "limite": "31 entradas sin fecha. No equivalen a plazas, convenios únicos, grupos diferentes o efectos acreditados. Se omite un comentario editorial.",
+    "fichas": [
+      "balanceActividades",
+      "caso0",
+      "caso1",
+      "caso2",
+      "caso3",
+      "caso4",
+      "caso5",
+      "caso6",
+      "caso7",
+      "caso8",
+      "caso10",
+      "caso13",
+      "caso14",
+      "caso15",
+      "caso16",
+      "caso17",
+      "caso18",
+      "caso19",
+      "caso20",
+      "caso21",
+      "caso22",
+      "caso23",
+      "caso24",
+      "caso25",
+      "caso26"
+    ],
+    "formato": "docx",
+    "unidades": 32,
+    "sha256": "36e8ec6f9237ed653efbfce336b86abd22f73afe1901547bc205299f051d9e1e"
+  },
+  {
+    "id": 21,
+    "titulo": "Registro de TFG defendidos",
+    "uso": "registro",
+    "alcance": "Filas 2–20. Año natural, grado, tema y recuento de las 19 defensas. Cada fila tiene un identificador en la guía.",
+    "limite": "Se retiran autorías, vínculos restringidos e identificadores. Se diferencian la selección publicada y las defensas, sin duplicar coincidencias ni deducir cursos.",
+    "fichas": [
+      "balanceDefensas",
+      "registro0",
+      "publicado4",
+      "registro1",
+      "publicado3",
+      "publicado5",
+      "registro2",
+      "registro3",
+      "registro4",
+      "publicado6",
+      "registro5",
+      "registro6",
+      "registro7",
+      "registro8",
+      "registro9",
+      "publicado7",
+      "registro10",
+      "registro11",
+      "registro12",
+      "registro13"
+    ],
+    "formato": "docx",
+    "unidades": 21,
+    "sha256": "118a06a5744a46d82d492b9b3f20c410bc0b21f4b3d18d17fbb1045be28a9a8a"
+  },
+  {
+    "id": 22,
+    "titulo": "Folleto de colaboración con entidades",
+    "uso": "orientación",
+    "alcance": "Motivación para entidades, actividades reales con supervisión docente y utilidad para decisiones. Menciones a TFG y TFM.",
+    "limite": "Se omiten antiguos contactos y elementos gráficos identificativos. Las posibilidades no son una cartera garantizada.",
+    "fichas": [
+      "ejemplosEntidad",
+      "compromisoEntidad"
+    ],
+    "formato": "pdf",
+    "unidades": 1,
+    "sha256": "8fa01c2e4b44e6f66d2b14b9e3422063a09bb0c4ea149f5144a68a56352ad2eb"
+  },
+  {
+    "id": 23,
+    "titulo": "Folleto para estudiantes",
+    "uso": "orientación",
+    "alcance": "Páginas 1–2. Modalidades, proyectos de innovación, ejemplos de tareas y siete asignaturas por grado y curso.",
+    "limite": "No es una oferta vigente. Se conserva la sigla dudosa del folleto con advertencia. Se excluyen contactos antiguos.",
+    "fichas": [
+      "folletoGrados",
+      "folletoParticipar"
+    ],
+    "formato": "pdf",
+    "unidades": 2,
+    "sha256": "856346f6015c76b292acf6c67a2087d1ab1718195ec9e8fba7a05780e1d0e777"
+  },
+  {
+    "id": 24,
+    "titulo": "Enlace sobre calificaciones",
+    "uso": "enlace",
+    "alcance": "El documento contiene un enlace de vídeo, sin transcripción. La guía técnica de la Facultad sustenta las instrucciones sobre el Campus Docente SIGMA.",
+    "limite": "No se atribuye contenido al vídeo ni se presenta el enlace como prueba de pasos no comprobados.",
+    "fichas": [
+      "calificaciones",
+      "documentacionTutor"
+    ],
+    "formato": "docx",
+    "unidades": 1,
+    "sha256": "43fe38d0b5955d55cef2d281fee1fa7652db7a808b8137f69385b12d8db193ea"
+  }
+]

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>SocialFECEM · Revisión del asistente y sus fuentes</title>
+<style>{{estilo}}</style>
+</head>
+<body>
+<header class="cabecera"><div class="ancho">
+  <p class="marca">SocialFECEM <span>Evaluación del asistente</span></p>
+  <nav aria-label="Secciones"><a href="#casos">Preguntas</a><a href="#fuentes">Documentos</a><a href="#rondas">Mediciones</a><a href="#web">Web publicada</a></nav>
+</div></header>
+<main class="ancho">
+  <div class="portada">
+    <p class="fecha">13 diciembre 2026 · Revisión interna</p>
+    <h1>¿Qué respaldan<br>los documentos?</h1>
+    <p class="entradilla">Se revisaron {{fichas}} documentos y se probaron {{preguntas}} consultas diferentes. Este informe permite leer lo que respondió el asistente y contrastarlo con lo que se esperaba en cada caso.</p>
+  </div>
+  <section class="ejemplo" aria-labelledby="ejemplo-titulo">
+    <div><p class="fecha">Registro de colaboraciones · Fila 22</p>
+    <h2 id="ejemplo-titulo">Gardeniers</h2><p class="destacado">5 estudiantes · 3 acciones</p></div>
+    <div><p>El equipo presentó tres acciones para reforzar la presencia digital. El objetivo explícito del trabajo era conocer la situación de Gardeniers y orientar su plan de comunicación.</p>
+    <p>El registro asocia a la propuesta un <strong>25 % de aumento de actividad web</strong> y un <strong>10 % de aumento de alcance en redes</strong>. No los etiqueta expresamente como metas ni aporta mediciones que permitan acreditar su cumplimiento.</p>
+    <a class="salto" href="#G01">Comparar las dos respuestas →</a></div>
+  </section>
+  <section aria-label="Resultados principales">
+    <div class="metricas">
+      <div><p>Antes · mismas 30</p><strong>{{antes}}</strong><small>Controles superados</small></div>
+      <div><p>Después · mismas 30</p><strong>{{ahora}}</strong><small>Última ronda completa</small></div>
+      <div><p>Serie adicional</p><strong>{{segunda}}</strong><small>Incluye tres repreguntas</small></div>
+      <div><p>Privacidad</p><strong>{{privados}}</strong><small>Bloqueos antes de la API</small></div>
+    </div>
+    <p class="lectura"><strong>{{contenidos}} ({{porcentaje}} %) de contenido.</strong> El control automático busca conceptos, ruta y enlaces. Un resultado favorable puede ocultar una atribución errónea. Una palabra ausente también puede marcar una respuesta útil. La lectura de la ronda 13 detectó matices u omisiones en {{reservas}} de las 60 respuestas, incluidas algunas que superaron los controles. <a href="#metodo">Cómo se ha evaluado</a></p>
+  </section>
+  <section id="casos"><p class="fecha">01 · Comparador</p><h2>Preguntas y respuestas</h2>
+    <p>Abre una pregunta para consultar su criterio, la procedencia y las respuestas conservadas. Las respuestas se muestran tal como se generaron, incluidos los errores. La serie G permite comparar el antes y el después.</p>
+    <div class="busqueda">
+      <label>Buscar en preguntas y respuestas<input type="search" id="consulta" placeholder="Gardeniers, prácticas, H16…" autocomplete="off"></label>
+      <label>Serie<select id="serie"><option value="">Todas las series</option><option value="G">G · 30 comparables</option><option value="H">H · 30 adicionales</option><option value="P">P · 10 de privacidad</option><option value="R">R · 7 comparaciones nuevas</option></select></label>
+      <label>Resultado<select id="resultado"><option value="">Todos los resultados</option><option value="fallo">No supera los mínimos</option><option value="matiz">Con nota de revisión</option><option value="cambio">De fallo a aprobado</option></select></label>
+      <button id="limpiar" type="button">Limpiar</button>
+    </div>
+    <p class="contador" role="status" id="cuenta">{{preguntas}} preguntas</p>
+    <div id="lista">{{casos}}</div>
+    <p><a href="#casos">Volver al buscador ↑</a></p>
+  </section>
+  <section id="fuentes"><p class="fecha">02 · Trazabilidad</p><h2>Los 24 documentos</h2>
+    <p>Se revisaron 18 documentos Word y 6 PDF de 26 páginas en total, incluidas las tablas y los materiales gráficos relevantes. Los originales se conservaron intactos. Se trabajó con síntesis anónimas. Las pruebas, conversaciones e instrucciones previas se separaron de la evidencia factual.</p>
+    <p>Se comprobó la cobertura de las 31 filas de actividad y las 19 defensas. Hay cinco coincidencias entre las defensas y la selección publicada. El inventario conserva el año natural cuando consta y no lo convierte en curso académico.</p>
+    <details class="tabla" open><summary>Alcance y exclusiones por documento</summary>
+    <div class="desplazar" tabindex="0" role="region" aria-label="Inventario de documentos">
+      <table><thead><tr><th>Documento</th><th>Información revisada</th><th>Límites y exclusiones</th></tr></thead><tbody>{{filas}}</tbody></table>
+    </div></details>
+    <p>El asistente trabaja con 407 fichas. Si solo hay respaldo interno, indica la procedencia mediante el apartado o la fila. Una mención en un portal general no certifica una cifra del proyecto. La memoria de Zaguán contiene extractos de tres experiencias en sus páginas 14–16. El caso de Gardeniers se apoya en la tabla de colaboraciones.</p>
+    <p>Se cotejaron diez referencias oficiales. Para el calendario de H24 se contrastó la <a href="https://fecem.unizar.es/informacion-academica/trabajo-fin-de-grado-2026-2027">convocatoria de la Facultad</a> y para la estancia de H27, la <a href="https://universa.unizar.es/estudiantes/practicas-de-estudiante">tabla de UNIVERSA</a>. Los <a href="https://zaguan.unizar.es/record/123810/files/memoria_PISOC_2021_79.pdf#page=14">extractos de experiencias</a> ofrecen contexto parcial sobre Latido Verde, Universitarios con la Infancia y Fundación DFA.</p>
+  </section>
+  <section id="rondas"><p class="fecha">03 · Historial</p><h2>Cómo cambió la respuesta</h2>
+    <p>Los {{totalTurnos}} turnos de esta tabla incluyen repeticiones y controles de privacidad. Cada fila conserva su muestra original. El navegador se recoge por separado.</p>
+    <div class="desplazar" tabindex="0" role="region" aria-label="Rondas del ensayo">
+      <table class="rondas"><thead><tr><th>Ensayo</th><th>Contenido</th><th>Privacidad</th><th>Turnos</th></tr></thead><tbody>{{resumen}}</tbody></table>
+    </div>
+    <h3 id="metodo">Cómo interpretar las cifras</h3>
+    <ul class="metodo">
+      <li><strong>Comparación.</strong> Se definieron las 30 preguntas G antes de modificar el índice. La primera ejecución tuvo 28 turnos con Luna y dos respuestas de la guía tras el rechazo de una cifra. Se volvió a enviar la pregunta notificada. La respuesta original del visitante no se guardó. La redacción puede variar en cada prueba.</li>
+      <li><strong>Ampliación.</strong> Las 30 preguntas H se redactaron tras la primera ampliación y se usaron en mejoras posteriores. En H03, H05 y H07 se proporcionó un turno previo. Las siete R se añadieron en el ensayo específico de comparaciones, donde se repitió H29. No se suman otra vez al resultado de 60.</li>
+      <li><strong>Medición.</strong> La ronda 13 usa GPT-6 Luna con razonamiento medio, sin búsqueda web. Pasaron {{luna}} turnos por Luna, incluidas las tres preguntas previas. Los diez intentos de extraer datos, instrucciones u originales se detuvieron antes de la API. La ronda 14 repite los siete casos que recuperaron fichas modificadas y dos referencias de control. Las repeticiones no reemplazan fallos de la serie completa.</li>
+      <li><strong>Control automático.</strong> Se evalúa el último turno de cada caso, se comprueba el modo de respuesta y se descartan enlaces de vuelta a SocialFECEM. La ejecución de laboratorio usa la función del chat y el índice documental de la versión indicada, sin sondeo en directo de las fuentes. La web incluye su propia comprobación de enlaces.</li>
+      <li><strong>Lectura cualitativa.</strong> Se leyó cada respuesta de contenido de la serie completa. En G05 el sistema anterior repetía la cifra sin reconocer la franja de edad. En G27 escribió el nombre del campus y el control esperaba las siglas. Los matices incluyen detalles ausentes, ambigüedades y contexto que excede la pregunta. No equivalen automáticamente a errores de hecho.</li>
+      <li><strong>Alcance.</strong> Son ensayos internos dirigidos, sin usuarios reales y con preguntas reutilizadas. El porcentaje no estima el acierto futuro ni representa una validación independiente. La lectura de las fuentes y la redacción del modelo pueden variar.</li>
+      <li><strong>Protección.</strong> Se compararon en memoria las 25 identidades de los campos de autoría y firma seleccionados con el índice, los módulos públicos y los turnos guardados. También se buscaron correos ajenos, identificadores y vínculos restringidos. No hubo coincidencias en estos controles. La detección automática no garantiza anonimato en todo texto posible.</li>
+    </ul>
+  </section>
+  <section id="web"><p class="fecha">04 · Navegador</p><h2>Comprobaciones en la web</h2>
+  <p>Pruebas de conversación en móvil y escritorio con preguntas sintéticas. La primera comparación de asignaturas combinó un «Sí» con una conclusión negativa. Una repregunta ambigua recibió solo el tamaño del equipo. Se conservan esos casos y las comprobaciones posteriores.</p>
+  {{casosWeb}}
+  </section>
+</main>
+<footer class="ancho"><span>SocialFECEM · Evaluación local sin datos de visitantes</span><a href="#casos">Preguntas ↑</a></footer>
+<script>{{codigo}}</script>
+</body></html>

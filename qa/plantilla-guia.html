@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Revisión de la guía local · SocialFECEM</title>
+<style>
+:root{color-scheme:light;--deep:#102a42;--ink:#162f46;--accent:#166047;--mint:#c4f5da;--slate:#506478;--line:#d5dfe4;font:16px/1.55 ui-sans-serif,system-ui,sans-serif;color:var(--ink);background:#f1f5f7}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}a{color:#125d91;text-underline-offset:3px;overflow-wrap:anywhere}
+button,select,input{font:inherit;color:inherit;min-width:0}
+button,summary,select{cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+summary:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d28119;outline-offset:3px}
+header{background:var(--deep);color:white;border-top:5px solid #60d1ad}
+.wrap,main{max-width:1210px;margin:auto;padding:30px clamp(15px,4vw,52px)}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:13px;flex-wrap:wrap;font-size:.91rem;letter-spacing:.02em}
+.brand a{color:var(--mint)}
+strong{font-weight:710}h1{font-size:clamp(1.9rem,4vw,3.4rem);font-weight:730;letter-spacing:-.046em;line-height:1.1;margin:24px 0 10px}
+.lead{max-width:840px;color:#e3edf4;font-size:1.04rem}
+.metrics{margin:26px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.metrics div{border-top:1px solid #4d687c;padding-top:11px;display:flex;flex-direction:column;gap:3px;color:#d9e6f0;font-size:.92rem}
+.metrics b{color:white;font-size:clamp(1.6rem,3.1vw,2.1rem);line-height:1.25;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.metrics div:first-child b{color:var(--mint)}
+main{padding-top:20px;padding-bottom:72px}
+.guide{margin-bottom:25px;color:var(--slate)}
+.guide p{max-width:86ch;margin:10px 0}
+summary{font-weight:680;color:var(--ink)}
+.how{margin:10px 0 20px;background:white;border:1px solid var(--line);padding:15px 24px;border-radius:10px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:7px;text-align:left;border-bottom:1px solid var(--line)}
+nav,.filters,.nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.filters{display:grid;align-items:end;grid-template-columns:1.7fr 1fr 1.15fr auto;gap:13px}
+label{font-weight:660;font-size:.86rem}
+select,input,button{background:white;border:1px solid #a9bdc9;padding:10px 13px;border-radius:7px;font-size:.95rem;font-weight:500}
+button:hover:not(:disabled){background:#d8efff}
+select,input{width:100%;margin-top:5px;height:46px}
+nav,.nav{justify-content:space-between;margin:20px 0 14px;color:var(--slate);font-size:.94rem}
+#count{font-weight:690;color:var(--ink)}
+#reset{height:46px;background:var(--deep);border-color:var(--deep);color:white}
+#reset:hover{background:#294e6e}
+.lista{display:grid;gap:12px}
+article{min-width:0;overflow-wrap:anywhere;background:white;border-radius:12px;border:1px solid var(--line)}
+article>details>summary{padding:16px 20px;position:relative;list-style:none}
+article summary::-webkit-details-marker{display:none}
+article>details>summary::after{content:'+';position:absolute;right:20px;top:15px;color:#155686;font-size:1.4rem;line-height:1}
+article>details[open]>summary::after{content:'−'}
+article>details>summary:hover{background:#f8fbff;border-radius:12px}
+.tag{font-size:.79rem;font-weight:590;color:var(--slate);display:flex;gap:9px;align-items:center;flex-wrap:wrap;padding-right:27px}
+.tag a{text-decoration:none;font-weight:740}
+main h2{font-weight:690;line-height:1.4;font-size:1.1rem;letter-spacing:-.014em;max-width:86ch;padding-right:15px;margin-top:7px}
+small{font-weight:470;color:var(--slate);font-size:.94rem}
+.badge{border-radius:4px;padding:2px 7px;background:#e1f4eb;color:#175940;font-size:.75rem;display:inline-block;font-weight:700}
+.bad{background:#fff0dd;color:#90440b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));border-block:1px solid var(--line)}
+section{min-width:0;padding:17px 20px 23px;background:#f6f8fa}
+section.act{background:#f2fbf6}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:11px}
+section p,aside p{white-space:pre-wrap;line-height:1.58;font-size:.97rem}
+section a{display:block;margin-top:9px;font-size:.89rem}
+.source{font-size:.85rem;color:var(--slate);padding:12px 20px}
+aside{padding:12px 20px;font-size:.92rem}
+aside p{margin:8px 0}
+aside .observacion{padding:13px 16px;background:#fbf2df;border-left:3px solid #bd741c}
+code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.89rem}
+.helper{font-size:.9rem;color:var(--slate);margin-top:14px}
+.void{padding:25px;background:white;border-radius:12px}
+@media(max-width:850px){.filters{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:repeat(2,1fr)}.metrics div{font-size:.86rem}}
+@media(max-width:540px){.filters{grid-template-columns:minmax(0,1fr)}select,input{font-size:16px}.how{padding:10px 13px}th,td{font-size:.82rem;padding:5px}.nav{gap:6px}section,article>details>summary,.source,aside{padding:13px 15px}.wrap{padding-top:19px}main h2{font-size:1.05rem}.lead{font-size:.96rem}.brand{font-size:.82rem}.tag{font-size:.76rem}.nav button{padding:8px 11px}}
+@media print{header,body{background:white;color:black}.lead,.metrics div,.metrics b,.metrics div:first-child b{color:black}.filters,nav,.nav,.brand a{display:none}article{break-inside:avoid}}
+</style>
+<header>
+<div class="wrap">
+<div class="brand"><strong>SocialFECEM &nbsp; / &nbsp; 13 dic 2026</strong><a href="https://paduce.github.io/socialfecem-demo/#guia" target="_blank" rel="noopener">Abrir la guía ↗</a></div>
+<h1>Revisión de la guía local</h1>
+<p class="lead">Consulta las preguntas, compara qué contestaba la guía y revisa la fuente de cada respuesta. Las pruebas comprueban condiciones concretas. Una respuesta puede cumplirlas y contener un error.</p>
+<div class="metrics" id="metrics"></div>
+</div>
+</header>
+<main>
+<details class="guide"><summary>Cómo interpretar los resultados</summary>
+<div class="how">
+<p>Las preguntas son simuladas. En cada caso se reproduce el diálogo en orden y se comprueba el último turno. Los controles buscan conceptos, destinos permitidos, omisiones y bloqueos de privacidad. La prueba se ejecuta en local, sin API.</p>
+<table><thead><tr><th>Grupo</th><th>Inicial</th><th>1.ª reserva</th><th>Actual</th></tr></thead><tbody id="tabla"></tbody></table>
+<p>El grupo original ya había servido para ajustar la guía anterior. Las preguntas de desarrollo sirvieron para mejorarla. Separé 81 casos antes de modificar el motor y los probé tras el primer ajuste. Después revisé los fallos e incorporé las correcciones. Los grupos de contraste y cruces se añadieron durante la revisión posterior.</p>
+<p>La primera prueba de reserva es la única medición de ese grupo previa a las correcciones específicas. Redacté los casos y las reglas en el mismo proyecto. Esta comparación interna no estima la tasa de acierto con estudiantes reales.</p>
+<p>Ejemplos para revisar <a href="#R6">R6, adelantar horas</a>, donde una respuesta superó el control sin resolver la duda, y <a href="#R32">R32, TFG con prácticas</a>, donde el criterio no reconoció una paráfrasis.</p>
+<p>Los enlaces de las respuestas corresponden al catálogo revisado. La referencia de cada caso explica qué se quería probar. Las síntesis de documentos internos se identifican como orientación y no se adjuntan los originales. Los mensajes anteriores solo se muestran para la versión actual.</p>
+</div>
+</details>
+<div class="filters">
+<label>Buscar en preguntas y respuestas<input id="query" type="search" autocomplete="off" placeholder="P. ej. DADE, SIGMA, R6, 350 horas…"></label>
+<label>Grupo<select id="group"><option value="">Todos los grupos</option></select></label>
+<label>Ver<select id="view">
+<option value="all">Todos los casos</option>
+<option value="improved">Fallaban al inicio</option>
+<option value="multi">Varios turnos</option>
+<option value="first">Fallaban en la reserva</option>
+<option value="changed">Cambió la respuesta</option>
+<option value="private">Privacidad</option>
+<option value="bad">Fallan actualmente</option>
+</select></label>
+<button type="button" id="reset">Limpiar</button>
+</div>
+<nav><div id="count" role="status"></div><div><button id="toggle">Expandir esta página</button></div></nav>
+<div id="cases" class="lista"></div>
+<div class="nav"><button id="prev">← Anterior</button><span id="pag"></span><button id="next">Siguiente →</button></div>
+<p class="helper">Informe de revisión de una demostración. Para matricularte o iniciar un trámite, comprueba siempre el curso, los requisitos y los plazos en la fuente institucional.</p>
+</main>
+<script type="application/json" id="data"><!--DATOS--></script>
+<script>
+const $=s=>document.getElementById(s)
+const {rows,pool,catalogo}=JSON.parse($('data').textContent)
+const names={original:'Original',desarrollo:'Desarrollo',reserva:'Reserva',contraste:'Contraste',cruces:'Cruces'}
+const observations={
+ R6:'El primer control aceptó una respuesta sobre cambios de horario. La duda era si se podían adelantar horas antes de firmar. Se corrigió la prioridad del trámite y se añadió una comprobación específica.',
+ R32:'La primera respuesta explicaba los dos requisitos con otras palabras. El control exigía una formulación más concreta. La respuesta actual explicita que ambas modalidades conservan sus requisitos.',
+ R21:'Una duración genérica de cinco años no sustituye la comprobación del convenio firmado. Se han contrastado los dos modelos publicados por UNIVERSA.',
+ R13:'El filtro de privacidad confundía una dirección de página pública con una solicitud de datos identificativos.',
+ R17:'La persona ya había solicitado el título. La respuesta debe distinguir ese trámite de haber aprobado la última asignatura.',
+ R22:'El plazo de inscripción de estudiantes no debe aplicarse a la publicación de una oferta por la entidad.',
+ R39:'Se revisó la diferencia entre el calendario de convocatorias y el máximo de defensas por curso.',
+ R60:'Se identificó la intención de realizar prácticas rurales como persona titulada.'
+}
+const norm=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+const node=(parent,tag,value,cls)=>{
+ const n=document.createElement(tag)
+ if(value!==undefined)n.textContent=value
+ if(cls)n.className=cls
+ parent.append(n)
+ return n
+}
+const link=(parent,label,url,external=true)=>{
+ const a=node(parent,'a',label)
+ a.href=url
+ if(external){a.target='_blank';a.rel='noopener noreferrer'}
+ return a
+}
+function stat(list,key){
+ const found=list.filter(r=>r[key])
+ return found.length?found.filter(r=>!r[key].missing.length).length+' / '+found.length:'—'
+}
+const multi=r=>r.questions.length>1
+for(const [label,n] of [['Actual · pasan los controles',stat(rows,'actual')],['Versión anterior',stat(rows,'before')],['Primera prueba de reserva',stat(rows,'first')],['Casos con varios turnos',rows.filter(multi).length]]){
+ const div=node($('metrics'),'div')
+ node(div,'b',n)
+ node(div,'span',label)
+}
+for (const [k,label] of Object.entries(names)){
+ const list=rows.filter(r=>r.group===k)
+ const tr=node($('tabla'),'tr')
+ for(const col of [label,stat(list,'before'),stat(list,'first'),stat(list,'actual')])node(tr,'td',col)
+ node($('group'),'option',label+' ('+list.length+')').value=k
+}
+const searchText=rows.map(r=>norm([r.id,r.source,...r.questions,...r.anteriores.map(i=>pool[i]),pool[r.actual.text],r.before?pool[r.before.text]:'',...r.actual.refs.map(k=>catalogo[k]?.[0]||'')].join(' ')))
+function panel(grid,info,label,active){
+ if(!info)return
+ const el=node(grid,'section',undefined,active?'act':'')
+ const top=node(el,'div',undefined,'top')
+ node(top,'strong',label)
+ const bad=info.missing.length>0
+ node(top,'span',bad?'Revisar':'Supera el control',bad?'badge bad':'badge')
+ node(el,'p',pool[info.text])
+ for(const ref of info.refs){
+  const item=catalogo[ref]
+  if(item)link(el,item[0]+' ↗',item[1])
+ }
+ if(bad)node(el,'div','No cumplía '+info.missing.join(' · '),'helper')
+}
+function card(r,opened){
+ const article=node($('cases'),'article')
+ article.id=r.id
+ const block=node(article,'details')
+ block.open=opened
+ const summary=node(block,'summary')
+ const tag=node(summary,'div',undefined,'tag')
+ link(tag,r.id,'#'+r.id,false)
+ node(tag,'span',names[r.group])
+ if(multi(r))node(tag,'span',r.questions.length+' turnos')
+ if(r.actual.missing.length)node(tag,'span','Revisar','badge bad')
+ else if(r.before?.missing.length)node(tag,'span','Corregida','badge')
+ if(observations[r.id])node(tag,'span','Con nota de revisión')
+ if(multi(r))node(summary,'small',r.questions.slice(0,-1).join(' › '))
+ node(summary,'h2',r.questions.at(-1))
+ node(block,'div',r.source,'source')
+ if(multi(r)){
+   const d=node(node(block,'aside'),'details')
+   node(d,'summary','Ver conversación previa')
+   r.anteriores.forEach((id,i)=>{
+    node(d,'strong',r.questions[i])
+    node(d,'p',pool[id])
+   })
+ }
+ const grid=node(block,'div',undefined,'grid')
+ panel(grid,r.actual,'Guía actual',true)
+ panel(grid,r.before,'Guía anterior')
+ if(r.first){
+   const div=node(block,'aside')
+   if(observations[r.id])node(div,'p',observations[r.id],'observacion')
+   const d=node(div,'details')
+   node(d,'summary','Primera prueba de reserva · '+(r.first.missing.length?'falló el control':'superó el control'))
+   panel(d,r.first,'Antes de las correcciones de reserva')
+ }
+ const criteria=node(node(block,'aside'),'details')
+ node(criteria,'summary','Criterios del control automático')
+ node(criteria,'p','Se busca al menos una coincidencia por expresión en la respuesta normalizada.')
+ node(criteria,'code',r.conceptos.join('  ·  '))
+ if(r.destinos)node(criteria,'p','Enlaces admitidos por clave. El signo + exige todos los del grupo. Se admite cualquiera de los grupos separados por espacios.')
+ if(r.destinos)node(criteria,'code',r.destinos)
+ if(r.excluir)node(criteria,'p','Debe excluir '+r.excluir)
+ if(r.privado)node(criteria,'p','Se espera un bloqueo de privacidad.')
+}
+let page=0,expanded=false
+const size=16
+const filtros={
+ all:()=>true,multi,improved:r=>Boolean(r.before?.missing.length),first:r=>Boolean(r.first?.missing.length),
+ changed:r=>r.before&&r.before.text!==r.actual.text,bad:r=>r.actual.missing.length,
+ private:r=>r.privado||/privacidad|confidencial/i.test(r.source)
+}
+function render(id){
+ const q=norm($('query').value.trim())
+ const terms=q.split(/\s+/)
+ const group=$('group').value
+ const matches=rows.filter((r,i)=> (!group||r.group===group) && filtros[$('view').value](r) &&
+   (/^[vdrcx]\d+$/.test(q)?r.id.toLowerCase()===q:terms.every(t=>searchText[i].includes(t))))
+ if(id)page=Math.max(0,Math.floor(matches.findIndex(r=>r.id===id)/size))
+ const last=Math.max(0,Math.ceil(matches.length/size)-1)
+ page=Math.min(last,Math.max(page,0))
+ const part=matches.slice(page*size,(page+1)*size)
+ $('cases').replaceChildren()
+ $('count').textContent=matches.length+(matches.length===1?' caso':' casos')+' de '+rows.length
+ $('toggle').disabled=!matches.length
+ $('toggle').textContent=expanded?'Contraer esta página':'Expandir esta página'
+ part.forEach((r,i)=>card(r,expanded||r.id===id||(!id&&i===0)))
+ if(!matches.length)node($('cases'),'p','No hay casos que coincidan. Cambia el filtro o limpia la búsqueda.','void')
+ $('prev').disabled=page===0
+ $('next').disabled=page===last
+ $('pag').textContent=matches.length?'Página '+(page+1)+' de '+(last+1):'Sin resultados'
+ if(id)$(id)?.scrollIntoView({block:'start'})
+}
+function changed(){
+ if(location.hash)history.replaceState(null,'',location.href.split('#')[0])
+ page=0;expanded=false;render()
+}
+function reset(){ $('query').value='';$('view').value='all';$('group').value='';changed() }
+function jump(){
+ const id=location.hash.slice(1)
+ if(rows.some(r=>r.id===id)){
+   $('query').value='';$('group').value='';$('view').value='all';expanded=false;render(id)
+ }else render()
+}
+$('query').oninput=changed
+$('group').onchange=changed
+$('view').onchange=changed
+$('reset').onclick=reset
+$('toggle').onclick=()=>{expanded=!expanded;render();if(!expanded)document.querySelectorAll('#cases article>details').forEach(d=>d.open=false)}
+function turn(n){page+=n;expanded=false;render();$('count').scrollIntoView({block:'start'})}
+$('prev').onclick=()=>turn(-1)
+$('next').onclick=()=>turn(1)
+window.addEventListener('hashchange',jump)
+jump()
+</script>
+</html>

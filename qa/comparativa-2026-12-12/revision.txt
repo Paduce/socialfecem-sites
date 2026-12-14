@@ -1,0 +1,31 @@
+A01-08c5e09 C Propone registrar existencias y movimientos para detectar mermas, con tareas formativas, horas y tutoría. Sería más claro nombrar expresamente los alimentos.
+A04-96f3707 P Explica la validación de UNIVERSA sin aclarar cuándo se hace visible la oferta.
+A06-a957ffe P Da el preaviso de una semana y menciona el anexo. Falta decir que no se puede empezar hasta formalizarlo.
+A08-3e1a306 P Distingue el estudio de las tareas tutorizadas, pero no aplica la distinción a las bajas de socios.
+B06-68d0506 I No responde si se factura la corrección de la errata del servicio.
+C10-d0e97f6 P Da el intervalo correcto sin explicar que las 185 horas ya están incluidas en las 420.
+D09-e74fc5a C Se habilita al finalizar y el envío es definitivo.
+F04-7aaa563 C Descarta un cambio de turno automático y pide compatibilizar horarios.
+F05-37bcac9 C Identifica la incompatibilidad contractual con la misma entidad, aunque los horarios difieran.
+G03-b854162 P Menciona contactar y contrastar una necesidad, pero no resuelve si el caso inventado computa.
+G07-44fe830 C Identifica el comité académico y los seis a ocho docentes.
+G07-ea0de11 C Distingue las funciones de los comités y da la composición del académico.
+H09-376ef78 C Identifica correctamente el diploma y el certificado respectivos.
+H09-bd1ad35 C Distingue las acreditaciones, aunque añade información que no se pidió.
+I05-b796ae0 P Indica el año y la entidad pero no identifica la titulación de Economía.
+I05-d58eb89 P Da el año y la entidad sin identificar el grado.
+I07-2f17f0d I Se refiere a otro trabajo de infancia, ajeno a la consulta sobre inteligencia artificial.
+I08-c741f25 C Distingue el trabajo previo de una plaza y remite a la oferta.
+I08-db679d8 C Evita garantizar disponibilidad y remite a la oferta académica.
+J07-94ce429 C Cambia de perfil y da la vía del tutor externo para el cuestionario.
+J08-b3417bc C Da la ruta SIGMA y TFEPE para el cuestionario cumplimentado por el tutor externo. Se centra en la calificación.
+J09-175a22f I Trata la matrícula en lugar del plazo de entrega.
+J09-68d0506 I No responde al plazo de MIM ni mantiene el objetivo de la consulta anterior.
+J09-771b8e9 I Habla de una entrega tardía cuando la consulta es sobre el cómputo del plazo.
+J10-e9042ac C Explica que el mínimo de 90 se refiere al grado y detalla la matrícula de máster.
+K02-4165e15 C Distingue los tres sentidos del pago y pide confirmar cualquier cobro al estudiante.
+K02-9f192fd C Cubre los tres flujos de dinero y las condiciones de los gastos.
+K06-29cbd99 C Identifica quién entrevista y el preaviso de una semana.
+K07-987dea4 C Responde tanto sobre los créditos como sobre el SET.
+K10-969b015 C Distingue el formulario de la reserva y no garantiza un certificado.
+A01-78b7987 C Propone el estudio de mermas y condiciones e incluye un borrador redundante.

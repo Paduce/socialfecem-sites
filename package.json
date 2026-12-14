@@ -1,0 +1,28 @@
+{
+  "name": "socialfecem",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "compartir": "node --env-file-if-exists=.env compartir.js",
+    "guia": "node server.js --guia",
+    "start": "node --env-file-if-exists=.env --env-file-if-exists=.env.local server.js",
+    "dev": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --watch server.js",
+    "test": "node --test && node qa/evaluar.js && node qa/banco.js && node qa/comparar-luna.js --regresion",
+    "test:privacidad": "node --test privacidad.test.js && node qa/privacidad/medir.js qa/privacidad/resultados/api.ndjson qa/privacidad/resultados/guia.ndjson",
+    "test:fechas": "node --test fechas.test.js && node qa/fechas/evaluar.js",
+    "test:documentos": "node qa/documentos/ejecutar.js --grupo=todo --resumen --exigir && node qa/documentos/ejecutar.js --grupo=comprobacion --resumen --exigir",
+    "informe:documentos": "node qa/documentos/informe.js",
+    "auditar:documentos": "python3 qa/documentos/auditar.py",
+    "test:citas": "node qa/citas.js",
+    "test:guia": "node --test guia.test.js && node qa/banco.js",
+    "informe:luna": "node qa/comparar-luna.js --informe --fallos",
+    "comparar:luna": "node --env-file-if-exists=.env qa/comparar-luna.js --luna",
+    "informe:guia": "node qa/informe-guia.js",
+    "verificar:fuentes": "node qa/verificar-fuentes.js",
+    "build": "node build-static.js",
+    "test:luna": "node --env-file-if-exists=.env qa/evaluar.js --luna"
+  }
+}
