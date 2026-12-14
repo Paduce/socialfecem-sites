@@ -4,7 +4,7 @@ Demostración no oficial de [socialfecem.unizar.es](https://socialfecem.unizar.e
 
 ## Código de la demo de Sites
 
-Este repositorio privado contiene la aplicación completa. [La guía de GitHub Pages](https://github.com/Paduce/socialfecem-demo) se publica por separado. El chat forma parte de [la plantilla](pages/layout.html) y de [la interfaz](public/app.js). [El servidor local](server.js) y [el Worker de Sites](hosting/worker.js) usan el mismo [servicio de conversación](chat.js).
+Este repositorio público contiene la aplicación completa. La web y el asistente utilizan las síntesis revisadas incluidas en el código. Los documentos originales solo hacen falta para repetir el cotejo documental o revisar la información de origen. [La guía de GitHub Pages](https://github.com/Paduce/socialfecem-demo) se publica por separado. El chat forma parte de [la plantilla](pages/layout.html) y de [la interfaz](public/app.js). [El servidor local](server.js) y [el Worker de Sites](hosting/worker.js) usan el mismo [servicio de conversación](chat.js).
 
 Para arrancar sin consumir saldo, ejecuta `npm run guia` y abre [la guía local](http://127.0.0.1:3001/#guia). Para usar Luna en desarrollo, copia `.env.example` en `.env.local`, define `OPENAI_API_KEY` solo en ese archivo y ejecuta `npm start`. El servidor local lee también `.env`. Los comandos antiguos de evaluación en vivo y del túnel usan `.env` o el entorno del proceso.
 
